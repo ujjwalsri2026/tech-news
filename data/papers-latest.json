@@ -180,11 +180,11 @@
     "source": "Crossref",
     "category": "index",
     "url": "https://doi.org/10.21825/ewopinpractice.94702",
-    "pdf_url": null,
+    "pdf_url": "https://openjournals.ugent.be/ewopinpractice/article/id/94702/download/pdf/",
     "doi": "10.21825/ewopinpractice.94702",
     "citations": 0,
     "venue": "EWOP in Practice",
-    "open_access": false,
+    "open_access": true,
     "ai_summary": "No abstract available."
   },
   {
@@ -236,22 +236,6 @@
     "ai_summary": "No abstract available."
   },
   {
-    "id": "crossref:10.3998/mjcsl.3643",
-    "title": "Title Pending 3643",
-    "abstract": "",
-    "authors": [],
-    "published": "2033",
-    "source": "Crossref",
-    "category": "index",
-    "url": "https://doi.org/10.3998/mjcsl.3643",
-    "pdf_url": null,
-    "doi": "10.3998/mjcsl.3643",
-    "citations": 0,
-    "venue": "Michigan Journal of Community Service Learning",
-    "open_access": false,
-    "ai_summary": "No abstract available."
-  },
-  {
     "id": "crossref:10.3998/mjcsl.4120",
     "title": "Title Pending 4120",
     "abstract": "",
@@ -262,6 +246,22 @@
     "url": "https://doi.org/10.3998/mjcsl.4120",
     "pdf_url": null,
     "doi": "10.3998/mjcsl.4120",
+    "citations": 0,
+    "venue": "Michigan Journal of Community Service Learning",
+    "open_access": false,
+    "ai_summary": "No abstract available."
+  },
+  {
+    "id": "crossref:10.3998/mjcsl.3643",
+    "title": "Title Pending 3643",
+    "abstract": "",
+    "authors": [],
+    "published": "2033",
+    "source": "Crossref",
+    "category": "index",
+    "url": "https://doi.org/10.3998/mjcsl.3643",
+    "pdf_url": null,
+    "doi": "10.3998/mjcsl.3643",
     "citations": 0,
     "venue": "Michigan Journal of Community Service Learning",
     "open_access": false,
@@ -368,24 +368,6 @@
     "ai_summary": "No abstract available."
   },
   {
-    "id": "crossref:10.67805/jgrms.v2i9.156",
-    "title": "A Review of Phishing Detection Techniques Using Machine Learning and Natural Language Processing",
-    "abstract": "<jats:p>The goal of phishing attacks, which rank high among cyber risks, is to steal sensitive information (such as login passwords, financial data, and more) from unsuspecting people and companies. Blacklist, whitelist, rule, heuristic, and signature-based detection methods are no longer suitable due to the rising sophistication of phishing schemes. As a result, ML, DL, and NLP are rapidly becoming into effective instruments for detecting both well-known and brand-new forms of phishing. Background on phishing assaults, old ways of detecting them, and recent advances in intelligent phishing detection are all included in this article. It delves into several machine learning algorithms such as decision tree, LSTM, ANN, CNN, and RNN, as well as deep learning models like KNN, NB, and SVM. Also, natural language processing methods including word embedding, sentiment analysis, text categorization, and tokenization are explored with the aim of detecting phishing material. Presenting a comprehensive, precise, and up-to-the-minute phishing detection system is the ultimate goal of this study, which focuses on machine learning frameworks, performance indicators, present obstacles, and future research directions.</jats:p>",
-    "authors": [
-      "Dr. Sunita Dixit"
-    ],
-    "published": "2029",
-    "source": "Crossref",
-    "category": "index",
-    "url": "https://doi.org/10.67805/jgrms.v2i9.156",
-    "pdf_url": null,
-    "doi": "10.67805/jgrms.v2i9.156",
-    "citations": 0,
-    "venue": "Journal of Global Research in Multidisciplinary Studies(JGRMS)",
-    "open_access": false,
-    "ai_summary": "ML, DL, and NLP are rapidly becoming into effective instruments for detecting both well-known and brand-new forms of phishing . Background on phishing assaults and old ways of detecting them are all included in this article ."
-  },
-  {
     "id": "crossref:10.70239/arsu.2026.t85.n3.07",
     "title": "HYBRID NETWORK INTRUSION DETECTION SYSTEM BASED ON SIGNATURE ANALYSIS AND MACHINE LEARNING METHODS",
     "abstract": "<jats:p>In the context of increasing complexity of modern network infrastructures and the growing number of cyberattacks, improving the effectiveness of intrusion detection systems is a highly relevant task. The aim of this work is to develop and investigate a hybrid approach to network attack detection based on a combination of signature-based analysis and intelligent machine learning methods.  The research methods include analysis of requirements for anomaly detection systems, comparative analysis of existing solutions, design of a hybrid system architecture, and experimental modeling using multiclass classification of network traffic. The results demonstrate that integrating a neural model with a traditional detection system improves attack detection coverage and reduces the number of false positives.  The practical significance of the study lies in the possibility of deploying the proposed architecture in real corporate networks, while the theoretical significance consists in substantiating the effectiveness of a hybrid approach to traffic analysis. Future research directions include adaptive model training and expansion of the range of detectable attacks.</jats:p>",
@@ -408,25 +390,6 @@
     "ai_summary": "The aim of this work is to develop and investigate a hybrid approach to network attack detection based on signature-based analysis and intelligent machine learning methods . The practical significance of the study lies in the possibility of deploying the proposed architecture in real corporate networks ."
   },
   {
-    "id": "crossref:10.5705/ss.202025.0275",
-    "title": "Efficient Learning of Sparse Differential Networks in Multi-Source Non-Paranormal Models",
-    "abstract": "",
-    "authors": [
-      "Mojtaba Nikahd",
-      "Seyed Abolfazl Motahari"
-    ],
-    "published": "2029",
-    "source": "Crossref",
-    "category": "index",
-    "url": "https://doi.org/10.5705/ss.202025.0275",
-    "pdf_url": null,
-    "doi": "10.5705/ss.202025.0275",
-    "citations": 0,
-    "venue": "Statistica Sinica",
-    "open_access": false,
-    "ai_summary": "No abstract available."
-  },
-  {
     "id": "crossref:10.5705/ss.202025.0406",
     "title": "Distributed Learning of Single Index Model with Differential Privacy and Massive Data",
     "abstract": "",
@@ -447,6 +410,24 @@
     "ai_summary": "No abstract available."
   },
   {
+    "id": "crossref:10.67805/jgrms.v2i9.156",
+    "title": "A Review of Phishing Detection Techniques Using Machine Learning and Natural Language Processing",
+    "abstract": "<jats:p>The goal of phishing attacks, which rank high among cyber risks, is to steal sensitive information (such as login passwords, financial data, and more) from unsuspecting people and companies. Blacklist, whitelist, rule, heuristic, and signature-based detection methods are no longer suitable due to the rising sophistication of phishing schemes. As a result, ML, DL, and NLP are rapidly becoming into effective instruments for detecting both well-known and brand-new forms of phishing. Background on phishing assaults, old ways of detecting them, and recent advances in intelligent phishing detection are all included in this article. It delves into several machine learning algorithms such as decision tree, LSTM, ANN, CNN, and RNN, as well as deep learning models like KNN, NB, and SVM. Also, natural language processing methods including word embedding, sentiment analysis, text categorization, and tokenization are explored with the aim of detecting phishing material. Presenting a comprehensive, precise, and up-to-the-minute phishing detection system is the ultimate goal of this study, which focuses on machine learning frameworks, performance indicators, present obstacles, and future research directions.</jats:p>",
+    "authors": [
+      "Dr. Sunita Dixit"
+    ],
+    "published": "2029",
+    "source": "Crossref",
+    "category": "index",
+    "url": "https://doi.org/10.67805/jgrms.v2i9.156",
+    "pdf_url": null,
+    "doi": "10.67805/jgrms.v2i9.156",
+    "citations": 0,
+    "venue": "Journal of Global Research in Multidisciplinary Studies(JGRMS)",
+    "open_access": false,
+    "ai_summary": "ML, DL, and NLP are rapidly becoming into effective instruments for detecting both well-known and brand-new forms of phishing ."
+  },
+  {
     "id": "crossref:10.5705/ss.202026.0109",
     "title": "Inference for Extreme Value Index Through Individualized Fusion Learning",
     "abstract": "",
@@ -462,6 +443,27 @@
     "url": "https://doi.org/10.5705/ss.202026.0109",
     "pdf_url": null,
     "doi": "10.5705/ss.202026.0109",
+    "citations": 0,
+    "venue": "Statistica Sinica",
+    "open_access": false,
+    "ai_summary": "No abstract available."
+  },
+  {
+    "id": "crossref:10.5705/ss.202025.0230",
+    "title": "Two-way Subgroup Structure Learning for High Dimensional Clustered Survival Data",
+    "abstract": "",
+    "authors": [
+      "Ye He",
+      "Dongsheng Tu",
+      "Liu Liu",
+      "Ling Zhou"
+    ],
+    "published": "2029",
+    "source": "Crossref",
+    "category": "index",
+    "url": "https://doi.org/10.5705/ss.202025.0230",
+    "pdf_url": null,
+    "doi": "10.5705/ss.202025.0230",
     "citations": 0,
     "venue": "Statistica Sinica",
     "open_access": false,
@@ -489,21 +491,19 @@
     "ai_summary": "No abstract available."
   },
   {
-    "id": "crossref:10.5705/ss.202025.0230",
-    "title": "Two-way Subgroup Structure Learning for High Dimensional Clustered Survival Data",
+    "id": "crossref:10.5705/ss.202025.0275",
+    "title": "Efficient Learning of Sparse Differential Networks in Multi-Source Non-Paranormal Models",
     "abstract": "",
     "authors": [
-      "Ye He",
-      "Dongsheng Tu",
-      "Liu Liu",
-      "Ling Zhou"
+      "Mojtaba Nikahd",
+      "Seyed Abolfazl Motahari"
     ],
     "published": "2029",
     "source": "Crossref",
     "category": "index",
-    "url": "https://doi.org/10.5705/ss.202025.0230",
+    "url": "https://doi.org/10.5705/ss.202025.0275",
     "pdf_url": null,
-    "doi": "10.5705/ss.202025.0230",
+    "doi": "10.5705/ss.202025.0275",
     "citations": 0,
     "venue": "Statistica Sinica",
     "open_access": false,
@@ -550,42 +550,53 @@
     "ai_summary": "No abstract available."
   },
   {
-    "id": "pubmed:43173054",
-    "title": "The evolving role of visual artificial intelligence in medical performance assessments.",
-    "abstract": "Performance assessment of health professionals is a cornerstone of ensuring that health-care providers deliver evidence-based practices and outcomes within expected performance targets. Despite the historical value of human-based assessment methods in both high-stakes and everyday procedures, these methods are time-intensive, potentially biased, and poorly scalable. Advances in visual artificial intelligence (AI) technologies, such as computer vision and machine learning, in the last decade-encompassing capabilities such as hand and instrument tracking, gesture recognition, gaze and head tracking, three-dimensional pose estimation, workflow modelling, and error detection-offer promising alternatives for evaluating both technical and non-technical skills across medical specialties. In this Viewpoint, we review the current technological maturity of these systems for the performance assessment of health professionals, noting substantial progress alongside key gaps that limit clinical implementation, and discuss the potential risks of adopting these new technologies, including technical reliability, security, sustainability, regulatory, and social challenges.",
+    "id": "pubmed:43177853",
+    "title": "Dysphagia-Oriented Food Gels: Integrating Rheological Behavior and International Dysphagia Diet Standardization Initiative Classification for Rational Design.",
+    "abstract": "As global population aging accelerates, dysphagia has become a major challenge to nutritional intake, swallowing safety, and quality of life in older adults. Compared with conventional texture-modification strategies, food gels offer advantages because their structures and textural properties can be tailored while also enabling nutrient and bioactive delivery. This review covers recent advances in dysphagia-oriented food gels, including hydrogels, oleogels, bigels, and composite gels, with a focus on representative polysaccharide- and protein-based systems. Their potential roles in regulating gel structure, viscoelasticity, lubrication, and swallowing-related properties are critically evaluated in detail in relation to the International Dysphagia Diet Standardization Initiative (IDDSI) classification. Recent developments in 3D printing, physical processing, microfluidic construction, and artificial intelligence (AI)-assisted design are also discussed. Additionally, the relationships between IDDSI levels and rheological properties-including shear viscosity, viscoelasticity, yield behavior, and structural recovery-are presented. The findings underscore that empirical classification alone is insufficient; instead, a rational design must integrate rheology with tribological, oral-processing, and clinical assessments. Accordingly, we call for a paradigm shift from empirical texture modification toward a precision design that accounts for composition, microstructure, and patient-specific needs. However, the current evidence base remains largely preclinical, as neither IDDSI compliance nor favorable rheology independently guarantees swallowing safety. Future progress will depend on overcoming critical barriers related to personalized nutrition, clinical validation, standardization, cost, and industrial translation.",
     "authors": [
-      "Jason J Corso",
-      "Egide Abahuje",
-      "Nathan Louis",
-      "Roger D Dias",
-      "Robert B Hawkins",
-      "Milisa Manojlovich",
-      "Barbara Hamilton",
-      "Joseph A Dearani",
-      "John Stulak",
-      "Thoralf M Sundt",
-      "Michael Fitzsimons",
-      "Lachlan Dick",
-      "Connor Boyle",
-      "Emma Howie",
-      "Joe Norton",
-      "Claire Davies Tyler",
-      "Richard J E Skipworth",
-      "Korana Stakich-Alpirez",
-      "Francis D Pagani",
-      "Steven Yule",
-      "Donald S Likosky"
+      "Yue Wang",
+      "Baoping Wang",
+      "Xue Zhang",
+      "Ping Cheng",
+      "Jun Han",
+      "Zhiping Fan"
     ],
-    "published": "2027-Aug-18",
+    "published": "2027-Jan",
     "source": "PubMed",
     "category": "journal",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43173054/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43177853/",
     "pdf_url": null,
-    "doi": "10.1016/j.landig.2026.101105",
+    "doi": "10.1111/1541-4337.70735",
     "citations": 0,
-    "venue": "The Lancet. Digital health",
+    "venue": "Comprehensive reviews in food science and food safety",
     "open_access": false,
-    "ai_summary": "Performance assessment of health professionals is a cornerstone of ensuring that health-care providers deliver evidence-based practices and outcomes within expected performance targets . Despite the historical value of human-based assessment methods, these methods are time-intensive, potentially biased, and poorly scalable . Advances in visual artificial intelligence (AI) technologies, such as"
+    "ai_summary": "Review covers recent advances in dysphagia-oriented food gels . Food gels offer advantages because their structures and textural properties can be tailored . Recent developments in 3D printing, physical processing, microfluidic construction, and artificial intelligence (AI)-assisted"
+  },
+  {
+    "id": "pubmed:43177870",
+    "title": "Decoding monoclonal antibody viscosities via chemical interaction fingerprints.",
+    "abstract": "Monoclonal antibodies (mAbs) represent a dominant class of therapeutic agents, yet their translation into viable clinical products is severely bottlenecked by high-concentration formulation, which compromises subcutaneous delivery and large-scale manufacturing. Existing computational screening methods struggle to alleviate this bottleneck, restricted by an unviable trade-off between the prohibitive computational cost of molecular dynamics, the limited accuracy of property-based heuristics, and the black-box nature of deep learning models trained on scarce experimental data. Here, we present monoclonal antibody chemical interaction fingerprint (mAbCIF), a physics-grounded framework that simultaneously achieves high-throughput efficiency, physical interpretability, and superior predictive accuracy. By integrating coarse-grained force field potentials, mAbCIF maps the intermolecular interaction strengths driving antibody self-association into an intuitive, residue-level scoring architecture. Benchmarked across five independent datasets, mAbCIF yields a mean Spearman correlation of 0.58, substantially outperforming conventional tools like SCM (0.38) and DeepSCM (0.35). Crucially, we leverage this granular, mechanistic insight to guide the rational design and experimental validation of two low-viscosity antibody variants. Our framework provides a scalable, interpretable paradigm for early-stage candidate prioritization, directly accelerating the developability engineering of next-generation biotherapeutics.",
+    "authors": [
+      "Ting Wei",
+      "Haiying Wang",
+      "Junjie Zhu",
+      "Lingling Liu",
+      "Chenhui Zhang",
+      "Jingjing Li",
+      "Yi Li",
+      "Lingjian Yang",
+      "Quan Yu"
+    ],
+    "published": "2027-Dec-31",
+    "source": "PubMed",
+    "category": "journal",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43177870/",
+    "pdf_url": null,
+    "doi": "10.1080/19420862.2026.2773817",
+    "citations": 0,
+    "venue": "mAbs",
+    "open_access": false,
+    "ai_summary": "Monoclonal antibodies (mAbs) represent a dominant class of therapeutic agents . But translation into viable clinical products is severely bottlenecked by high-concentration formulation . Existing computational screening methods struggle to alleviate this bottleneck ."
   },
   {
     "id": "openalex:W7250208147",
@@ -950,6 +961,27 @@
     "ai_summary": "No abstract available."
   },
   {
+    "id": "openalex:W7250241661",
+    "title": "From Feedback to Feedforward: AI-Enhanced Formative Assessment for Self-Evaluation in EFL Non-English Majorsand’ Listeningand–Speaking Development",
+    "abstract": "",
+    "authors": [
+      "Dodi Mulyadi",
+      "Ratu Dinny Fauziah",
+      "Joko Slamet",
+      "Yusuf Hidayat"
+    ],
+    "published": "2027-10-01",
+    "source": "OpenAlex",
+    "category": "index",
+    "url": "https://doi.org/10.48311/lrr.2026.117091.82932",
+    "pdf_url": null,
+    "doi": "10.48311/lrr.2026.117091.82932",
+    "citations": 2,
+    "venue": "Unknown",
+    "open_access": false,
+    "ai_summary": "No abstract available."
+  },
+  {
     "id": "openalex:W7221472480",
     "title": "Explainable Machine Learning for Early Prediction of Multidrug-Resistant Bacterial Infections: Integrating Clinical, Microbiological, and Molecular Data to Advance Public Health and Antimicrobial Stewardship",
     "abstract": "",
@@ -964,6 +996,24 @@
     "doi": "10.21608/ejmm.2026.530029.2773",
     "citations": 0,
     "venue": "The Egyptian Journal of Medical Microbiology",
+    "open_access": false,
+    "ai_summary": "No abstract available."
+  },
+  {
+    "id": "openalex:W7250272159",
+    "title": "Beyond Depression: Enhancing Social Functioning in Pregnant Women Through a Psychosomatic Empowerment Intervention",
+    "abstract": "",
+    "authors": [
+      "Ladan Parang"
+    ],
+    "published": "2027-10-01",
+    "source": "OpenAlex",
+    "category": "index",
+    "url": "https://doi.org/10.22034/jcbms.2026.2090736.1114",
+    "pdf_url": null,
+    "doi": "10.22034/jcbms.2026.2090736.1114",
+    "citations": 0,
+    "venue": "Journal of Chemical, Biological and Medicinial Sciences",
     "open_access": false,
     "ai_summary": "No abstract available."
   },
@@ -1032,6 +1082,66 @@
     "citations": 0,
     "venue": "Revista Fluminense de Odontologia",
     "open_access": true,
+    "ai_summary": "No abstract available."
+  },
+  {
+    "id": "openalex:W7247735195",
+    "title": "The Contribution of Multimodal AI Tools to Multilingual Teachers’ GenAI Literacy: An Interventional Latent Growth Curve Modeling (LGCM) Analysis",
+    "abstract": "",
+    "authors": [
+      "Ali Derakhshan",
+      "Mehdi Solhi",
+      "Farzaneh Shakki"
+    ],
+    "published": "2027-09-01",
+    "source": "OpenAlex",
+    "category": "index",
+    "url": "https://doi.org/10.48311/lrr.2026.124276.83400",
+    "pdf_url": "https://lrr.modares.ac.ir/article_29491_7b81c4f46d031aa280f8293efa226a9b.pdf",
+    "doi": "10.48311/lrr.2026.124276.83400",
+    "citations": 4,
+    "venue": "Language Related Research",
+    "open_access": true,
+    "ai_summary": "No abstract available."
+  },
+  {
+    "id": "openalex:W7250263920",
+    "title": "The Effect of AI-Generated Emotional Pictures and the Role of Working Memory on Vocabulary Learning",
+    "abstract": "",
+    "authors": [
+      "Reza BakhsheshiAtigh",
+      "Javad Gholami",
+      "Salva KazemipourKhabbazi"
+    ],
+    "published": "2027-09-01",
+    "source": "OpenAlex",
+    "category": "index",
+    "url": "https://doi.org/10.48311/lrr/lrr.2025.116318.0",
+    "pdf_url": null,
+    "doi": "10.48311/lrr/lrr.2025.116318.0",
+    "citations": 0,
+    "venue": "Unknown",
+    "open_access": false,
+    "ai_summary": "No abstract available."
+  },
+  {
+    "id": "openalex:W7250253026",
+    "title": "Designing an EMP Teacher Education Program: Modalities and Structure in the Limelight",
+    "abstract": "",
+    "authors": [
+      "Mahsa Mehradkia",
+      "Gholam Reza Kiany",
+      "Hamid Allami"
+    ],
+    "published": "2027-09-01",
+    "source": "OpenAlex",
+    "category": "index",
+    "url": "https://doi.org/10.48311/lrr.2025.7190",
+    "pdf_url": null,
+    "doi": "10.48311/lrr.2025.7190",
+    "citations": 0,
+    "venue": "Unknown",
+    "open_access": false,
     "ai_summary": "No abstract available."
   },
   {
@@ -1243,46 +1353,6 @@
     "ai_summary": "No abstract available."
   },
   {
-    "id": "openalex:W7221776371",
-    "title": "“Calcare Cavernoso” as a key predisposing factor for sinkhole occurrence in Tuscany (Italy): inventory update, remote sensing detection, and GIS–ML susceptibility modelling",
-    "abstract": "",
-    "authors": [
-      "Marina Funaro",
-      "Stefania Nisio",
-      "Sergio Madonna"
-    ],
-    "published": "2027-07-01",
-    "source": "OpenAlex",
-    "category": "index",
-    "url": "https://doi.org/10.3301/rol.2026.40",
-    "pdf_url": "https://www.rendicontisocietageologicaitaliana.it/fulltext/4337/calcare-cavernoso-as-a-key-predisposing-factor-for-sinkhole-occurrence-in-tuscany-italy-inventory-update-remote-sensing-detection-and-gis-ml-susceptibility-modelling",
-    "doi": "10.3301/rol.2026.40",
-    "citations": 0,
-    "venue": "Rendiconti online della Società Geologica Italiana",
-    "open_access": true,
-    "ai_summary": "No abstract available."
-  },
-  {
-    "id": "openalex:W7221906828",
-    "title": "Anthropogenic sinkholes in the urban fabric of Messina (Sicily, Italy)",
-    "abstract": "",
-    "authors": [
-      "Mauro Bonasera",
-      "Stefania Nisio",
-      "Luigi Guerriero"
-    ],
-    "published": "2027-07-01",
-    "source": "OpenAlex",
-    "category": "index",
-    "url": "https://doi.org/10.3301/rol.2026.44",
-    "pdf_url": "https://www.rendicontisocietageologicaitaliana.it/fulltext/4341/anthropogenic-sinkholes-in-the-urban-fabric-of-messina-sicily-italy",
-    "doi": "10.3301/rol.2026.44",
-    "citations": 0,
-    "venue": "Rendiconti online della Società Geologica Italiana",
-    "open_access": true,
-    "ai_summary": "No abstract available."
-  },
-  {
     "id": "openalex:W7222402793",
     "title": "Census and geomechanical assessment of artificial cavities and sinkhole susceptibility in the ancient city of Sutri (VT, Italy)",
     "abstract": "",
@@ -1299,25 +1369,6 @@
     "doi": "10.3301/rol.2026.46",
     "citations": 0,
     "venue": "Rendiconti online della Società Geologica Italiana",
-    "open_access": true,
-    "ai_summary": "No abstract available."
-  },
-  {
-    "id": "openalex:W7249745362",
-    "title": "Influence of Intraocular Lens Material Constants on Retinal Image Quality: A Physics-Based Modeling and Ray-Tracing Study",
-    "abstract": "",
-    "authors": [
-      "Radman Moradi",
-      "Maliheh Ranjbaran"
-    ],
-    "published": "2027-07-01",
-    "source": "OpenAlex",
-    "category": "index",
-    "url": "https://doi.org/10.22075/ppam.2026.42078.1253",
-    "pdf_url": "https://ppam.semnan.ac.ir/article_11034_5f123c605d90ec98e3b8544d49136c31.pdf",
-    "doi": "10.22075/ppam.2026.42078.1253",
-    "citations": 0,
-    "venue": "Progress in Physics of Applied Materials",
     "open_access": true,
     "ai_summary": "No abstract available."
   },
@@ -1359,49 +1410,6 @@
     "citations": 0,
     "venue": "Rendiconti online della Società Geologica Italiana",
     "open_access": true,
-    "ai_summary": "No abstract available."
-  },
-  {
-    "id": "openalex:W7203685727",
-    "title": "Predictive Diagnosis of Intestinal Parasitic Infections Using Clinical Symptoms and Epidemiological Risk Factors: A Machine Learning Approach",
-    "abstract": "",
-    "authors": [
-      "Eman S. El-Wakil",
-      "Abdelrahman Said",
-      "Manar Lashin",
-      "Hassan A. Elgebaly",
-      "Fatma El-zahraa R. Saleh"
-    ],
-    "published": "2027-07-01",
-    "source": "OpenAlex",
-    "category": "index",
-    "url": "https://doi.org/10.21608/ejmm.2026.507667.2640",
-    "pdf_url": null,
-    "doi": "10.21608/ejmm.2026.507667.2640",
-    "citations": 0,
-    "venue": "The Egyptian Journal of Medical Microbiology",
-    "open_access": false,
-    "ai_summary": "No abstract available."
-  },
-  {
-    "id": "openalex:W7249733676",
-    "title": "Evaluating Effective AI Models for Surface and Groundwater Quality Prediction: A Review",
-    "abstract": "",
-    "authors": [
-      "Mohammad Khoshnam",
-      "Karami Hojat",
-      "Amin Shams",
-      "Özgür Kişi"
-    ],
-    "published": "2027-07-01",
-    "source": "OpenAlex",
-    "category": "index",
-    "url": "https://doi.org/10.22080/ceas.2026.32582.1127",
-    "pdf_url": null,
-    "doi": "10.22080/ceas.2026.32582.1127",
-    "citations": 0,
-    "venue": "Civil Engineering and Applied Solutions",
-    "open_access": false,
     "ai_summary": "No abstract available."
   },
   {
@@ -1500,46 +1508,6 @@
     "doi": "10.30511/pcdp.2026.2088443.1071",
     "citations": 0,
     "venue": "Power, Control and Data Processing Systems",
-    "open_access": true,
-    "ai_summary": "No abstract available."
-  },
-  {
-    "id": "openalex:W7234385136",
-    "title": "Classification of Persian Miniature Painting Schools Using a Vision Transformer and Transfer Learning",
-    "abstract": "",
-    "authors": [
-      "Darya Seifi Zarei",
-      "HamidReza Shahdoosti"
-    ],
-    "published": "2027-03-01",
-    "source": "OpenAlex",
-    "category": "index",
-    "url": "https://doi.org/10.30511/pcdp.2026.2095440.1101",
-    "pdf_url": "https://pcdp.qut.ac.ir/article_741849_c9771abba99170b38e31f24d1b564f7e.pdf",
-    "doi": "10.30511/pcdp.2026.2095440.1101",
-    "citations": 0,
-    "venue": "Power, Control and Data Processing Systems",
-    "open_access": true,
-    "ai_summary": "No abstract available."
-  },
-  {
-    "id": "openalex:W7219666300",
-    "title": "Visualizing a decade of machine translation research (2016–2025): A VOSviewer-based bibliometric analysis",
-    "abstract": "",
-    "authors": [
-      "Na Tang",
-      "Mohamed Abdou Moindjie",
-      "Zhennan Lyu",
-      "Shuo Wu"
-    ],
-    "published": "2027-02-28",
-    "source": "OpenAlex",
-    "category": "index",
-    "url": "https://doi.org/10.24200/jonus.vol12iss1pp1-19",
-    "pdf_url": "https://journal.unisza.edu.my/jonus/index.php/jonus/article/download/957/599",
-    "doi": "10.24200/jonus.vol12iss1pp1-19",
-    "citations": 0,
-    "venue": "Journal of Nusantara Studies (JONUS)",
     "open_access": true,
     "ai_summary": "No abstract available."
   },
@@ -1679,217 +1647,133 @@
     "ai_summary": "No abstract available."
   },
   {
-    "id": "pubmed:43173105",
-    "title": "The role and effectiveness of artificial intelligence in the evaluation of inferior alveolar nerve injury following mandibular third molar extraction.",
-    "abstract": "To evaluate artificial intelligence-assisted segmentation of mandibular third molars and inferior alveolar canals on panoramic radiographs, classify radiographic contact, and examine postoperative paresthesia by contact status. Existing clinical and radiographic records from 90 patients and 176 extraction sites were evaluated. Available cone-beam computed tomography images were used for supplementary assessment. Four independent U-Net models were trained using manual annotations for right and left third molars and canals. Intersection area and minimum contour distance in pixels were extracted from predicted masks for six machine learning classifiers. Contact status and postoperative paresthesia were examined descriptively. Mean Dice coefficients were 0.8391 and 0.8133 for right and left canals, and 0.8503 and 0.8276 for third molars, respectively. The artificial neural network/multilayer perceptron achieved the highest classification accuracy (right, 0.8909; left, 0.8818). Paresthesia occurred in 8 patients (8.9%) and at 10 extraction sites (5.7%), including two patients with bilateral involvement: 8/77 contact-positive sites (10.4%) and 2/99 contact-negative sites (2.0%). Mild hypoesthesia persisted in one patient at the 3-week assessment. Segmentation and contact classification based on intersection area and minimum contour distance may support preoperative assessment. Their value in predicting postoperative inferior alveolar nerve impairment requires independent clinical validation.",
+    "id": "pubmed:43177962",
+    "title": "Disparities in Healthcare Services and Gender-Affirming Hormone Therapy Among Chinese Transgender Men by Age, Education, Economy, and Region.",
+    "abstract": "This study aimed to analyze disparities in healthcare services for Chinese transgender men across multiple dimensions: age, education level, economic status, and region. This cross-sectional study examined healthcare disparities among Chinese transgender men between November 2022 and May 2023. A structured questionnaire assessed four domains: demographics (age, education, income, and region); healthcare access; hormone therapy status and barriers; and medication practices. Participants were recruited through medical institutions and WeChat platforms, with snowball sampling used to augment recruitment. Data were analyzed using R software. Analyses employed descriptive statistics to characterize the sample and chi-square tests to evaluate group differences, with statistical significance set at  The study revealed patterns in healthcare access and hormone therapy utilization among Chinese transgender men. Transgender men with higher education levels predominantly obtained transgender-related information through digital peer networks. Transgender men with income reported heightened concerns about medication safety, whereas those without income emphasized affordability challenges. Furthermore, transgender men in central and western China demonstrated a greater reliance on online pharmacy purchases and expressed heightened concerns regarding medication efficacy. Healthcare access, hormone therapy choices, and medication procurement practices among Chinese transgender men require substantial improvement. This is particularly urgent for minors, individuals without a university education, those without a stable income, and residents of central and western regions.",
     "authors": [
-      "Bahadır Şerbetçi",
-      "İsmail Hakkı Kınalıoğlu",
-      "Hasan Küçükkolbaşı"
+      "Jiaxin He",
+      "Jiangxiong Li",
+      "Xingyi Liu",
+      "Juan Liu",
+      "Yuwei Song",
+      "LvFen Gao",
+      "Lin Ma",
+      "Ling Su"
     ],
-    "published": "2026-Nov-11",
+    "published": "2026-Mar-17",
     "source": "PubMed",
     "category": "journal",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43173105/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43177962/",
     "pdf_url": null,
-    "doi": "10.1016/j.oooo.2026.11.008",
+    "doi": "10.1177/26884887261431681",
     "citations": 0,
-    "venue": "Oral surgery, oral medicine, oral pathology and oral radiology",
+    "venue": "Transgender health",
     "open_access": false,
-    "ai_summary": "Paresthesia occurred in 8 patients (8 patients) The artificial neural network/multilayer perceptron achieved the highest classification accuracy ."
+    "ai_summary": "Study examined healthcare disparities among Chinese transgender men between November 2022 and May 2023 . Participants were recruited through medical institutions and WeChat platforms . Study revealed patterns in healthcare access and hormone therapy utilization among Chinese Transgender men ."
   },
   {
-    "id": "pubmed:43173116",
-    "title": "Re: Giovanni Enrico Cacciamani, Aalamnoor Singh Pannu, Erik Thimansson, et al. Artificial Intelligence in Screening and Early Detection of Prostate Cancer. Eur Urol Focus. In press. https://doi.org/10.1016/j.euf.2026.11.003.",
-    "abstract": "",
+    "id": "pubmed:43177922",
+    "title": "Machine-Learning-Driven Bioinspired Generative Design for 3D Concrete Printing: A Conceptual Framework.",
+    "abstract": "Recent advances in machine learning (ML) and additive manufacturing have created new opportunities for generating multifunctional engineering designs. One emerging application is the integration of ML-driven generative design with bioinspired concepts for 3D concrete printing (3DCP). By learning geometric features and design principles from biological systems, ML models can generate novel design candidates that satisfy predefined performance objectives and manufacturing constraints. A conceptual framework is proposed that integrates biological inspiration, dataset preparation, generative modeling, design evaluation, and fabrication through 3DCP. Key challenge for implementation includes the printability constraints associated with overhanging geometries. This short communication discusses the potential of combining ML-based generative design and 3DCP to develop bioinspired concrete structures and outlines future research directions for applications in extreme environments.",
     "authors": [
-      "Takeshi Takahashi"
+      "Eka Oktavia Kurniati",
+      "Federico Pederson",
+      "Hee-Jeong Kim"
     ],
-    "published": "2026-Dec-11",
+    "published": "2026-Jul-22",
     "source": "PubMed",
     "category": "journal",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43173116/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43177922/",
     "pdf_url": null,
-    "doi": "10.1016/j.euf.2026.12.002",
+    "doi": "10.1177/23297662261467858",
     "citations": 0,
-    "venue": "European urology focus",
+    "venue": "3D printing and additive manufacturing",
     "open_access": false,
-    "ai_summary": "No abstract available."
+    "ai_summary": "Recent advances in machine learning (ML) and additive manufacturing have created new opportunities for generating multifunctional engineering designs . One emerging application is the integration of ML-driven generative design with bioinspired concepts for 3D concrete printing (3DCP)"
   },
   {
-    "id": "pubmed:43173112",
-    "title": "OncovigIA: Artificial Intelligence Surveillance as a Systemic Probe of the Lung Cancer Diagnostic Process in a Chilean Public Hospital.",
-    "abstract": "",
+    "id": "pubmed:43177865",
+    "title": "Generation of Synthetic Surgical Cohorts From Published Aggregate Data Using a Large Language Model: A Preliminary Study.",
+    "abstract": "BackgroundSynthetic datasets could expand access to surgical research training, but most generators require individual-level source data. We assessed whether a large language model could reconstruct a clinically coherent cohort from published aggregate statistics alone.MethodGemini 3.0 Pro received clinical coherence rules and aggregate distributions from a Swedish registry of 35,640 patients undergoing colon cancer surgery, including 675 with inflammatory bowel disease. It generated 150 synthetic records: 100 controls and 50 cases.StatisticsWe assessed between-group differences, distributional fidelity with Hellinger distance, Cohen's d, and Cramer's V, and multivariate structure with Spearman correlations.ResultsThe synthetic inflammatory bowel disease group reproduced the expected younger age (median, 66 vs 74 years; ",
     "authors": [
-      "José Peña",
-      "Juan Carlos Opazo",
-      "Joaquín Aguirre",
-      "Fernanda Fuentes",
-      "Daniela Westermeier",
-      "Álvaro Rivera",
-      "Ignacia Zanon",
-      "Karla Hernández",
-      "Eduardo Avendaño",
-      "Jorge López",
-      "Natalie Pinto",
-      "Sebastián Santana",
-      "Claudio Montenegro",
-      "Rocío Contreras",
-      "Richard Weber"
+      "Daniel Moya-Martínez",
+      "Carlos Blanco Velázquez",
+      "Julio Mayol"
     ],
-    "published": "2026-Dec-11",
+    "published": "2026-Dec-12",
     "source": "PubMed",
     "category": "journal",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43173112/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43177865/",
     "pdf_url": null,
-    "doi": "10.1016/j.arbres.2026.11.016",
+    "doi": "10.1177/15533506261517474",
     "citations": 0,
-    "venue": "Archivos de bronconeumologia",
+    "venue": "Surgical innovation",
     "open_access": false,
-    "ai_summary": "No abstract available."
+    "ai_summary": "MethodGemini 3.0 Pro received clinical coherence rules and aggregate distributions from a Swedish registry of 35,640 patients undergoing colon cancer surgery . It generated 150 synthetic records: 100 controls and 50 cases . The synthetic inflammatory bowel disease group reproduced the expected younger age ."
   },
   {
-    "id": "pubmed:43173080",
-    "title": "Bayesian Local-Global Network for Automated Hip Migration Percentage Estimation from Pelvic Radiographs in Cerebral Palsy.",
-    "abstract": "To develop and internally validate a Bayesian Local-Global Network (BLGN) for automated migration percentage (MP) estimation from pelvic radiographs in children with cerebral palsy (CP). In this retrospective study, 1004 consecutive anteroposterior pelvic radiographs (2008 hips; mean age 7.3 ± 4.0 years) from 761 children with CP (June 2018-May 2025) were annotated with eight landmarks by a radiologist. BLGN combines two separately trained U-Net pathways (full-resolution local and downsampled global) through tempered Bayesian fusion with disagreement-adaptive weighting and plausibility checks. Performance was evaluated using four-fold cross-validation with patient-level partitioning. MP agreement was assessed with the concordance correlation coefficient (CCC) and classification at 30% and 40% MP. Comparisons used generalized estimating equations clustered by patient. BLGN achieved a CCC of 0.931 (95% confidence interval [CI]: 0.897-0.956) right and 0.932 (95% CI: 0.891-0.964) left, with median absolute MP error of 1.91 and 2.03 percentage points (pp). Failure rates (MP error >10 pp) were 3.7% (right) and 2.5% (left). At 30% MP, sensitivity was 86.2% and specificity 95.0%. Failure odds were higher in older children (≥10 years; odds ratio 2.16, 95% CI: 1.23-3.79) and severely subluxed hips (>40% MP; odds ratio 3.60, 95% CI: 1.98-6.54). BLGN outperformed local-only (difference -0.40 pp, 95% CI: -0.70 to -0.11) and global-only (-2.12 pp, 95% CI: -2.38 to -1.86) pathways. Adaptive weighting and plausibility checks added no significant benefit. In this internal technical validation, BLGN agreed closely with an expert reader and outperformed either pathway alone. External validation is needed before clinical implementation.",
+    "id": "pubmed:43177887",
+    "title": "Local Structure and Haplotype Association of HPV16 Integration in Cervical Squamous Cell Carcinoma.",
+    "abstract": "Human papillomavirus type 16 (HPV16) integration can reshape the host genome, but integration coordinates alone reveal little about the resulting architecture. We analyzed whole-genome sequencing data from tumors, matched blood, and blood from one offspring of each of four patients with cervical squamous cell carcinoma. HPV16 was detected in all four tumors, and ten host-virus junctions at five loci were identified in three tumors. Six assembled contigs supported seven junctions. At GTF2I, a 55-bp reverse-oriented host alignment accounted for 46 previously unassigned bases, revealing a local rearrangement adjacent to the viral sequence. At FHIT, 20 of 22 and two of 18 junction-supporting fragments at the two boundaries, respectively, supported local assignments to haplotype label H2. Offspring genotypes identified transmission-informative alleles at 47.8%-48.6% of qualified patient heterozygous sites. No junction-supporting fragment or eligible mate directly covered a qualifying transmission-informative allele, illustrating the importance of marker position and fragment coverage. These findings distinguish nucleotide-level junction architecture, local haplotype association, and direct transmission linkage. Sequence-defined tumor junctions represent candidate markers for future patient-specific molecular monitoring.",
     "authors": [
-      "Andy Tsai"
+      "Cheng Cheng",
+      "Feiyue Wang",
+      "Peizhong Guan",
+      "Yan Wu",
+      "Zicheng Zhao",
+      "Jun Yu"
     ],
-    "published": "2026-Dec-11",
+    "published": "2026-Dec-12",
     "source": "PubMed",
     "category": "journal",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43173080/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43177887/",
     "pdf_url": null,
-    "doi": "10.1016/j.acra.2026.11.047",
+    "doi": "10.1093/gpbjnl/qzag118",
     "citations": 0,
-    "venue": "Academic radiology",
+    "venue": "Genomics, proteomics & bioinformatics",
     "open_access": false,
-    "ai_summary": "A Bayesian Local-Global Network (BLGN) has been developed for automated migration percentage (MP) estimation from pelvic radiographs in children with cerebral palsy (CP) BLGN combines two separately trained U-Net pathways (full-resolution local and downsampled global) through tempered Bayesian fusion with tempered Bayes"
+    "ai_summary": "Human papillomavirus type 16 (HPV16) integration can reshape the host genome, but integration coordinates alone reveal little about the resulting architecture . HPV16 was detected in all four tumors, and ten host-virus junctions at five loci were identified in three tumors ."
   },
   {
-    "id": "pubmed:43173062",
-    "title": "Factors influencing accuracy in static tooth-supported guided implant surgery: A perspective narrative review.",
-    "abstract": "Static computer-guided implant surgery has become widely adopted for enhancing implant placement precision; however, achieving optimal accuracy requires understanding the complex interplay of multiple technical, anatomical, and procedural factors. The purpose of this perspective narrative review was to synthesize factors influencing accuracy in tooth-supported static guided implant surgery. A literature search was conducted in the PubMed/MEDLINE, Embase, and Cochrane Library databases, supplemented with Google Scholar through March 2026 using keywords related to guided implant surgery, accuracy, and influencing factors, to include randomized controlled trials, prospective or retrospective cohort studies, systematic reviews, meta-analyses, and in vitro investigations. Of the 524 articles initially identified, 71 met the inclusion criteria and were included in the final analysis, yielding an inclusion rate of 13.5%. Manufacturing parameters influenced accuracy, including layer thickness, printing orientation, material E-modulus, and sleeve design. Sleeve-to-bone distance critically affected outcomes. Anatomical factors, including bone density, bone inclination, and site healing status, substantially impacted precision. Procedural elements demonstrated that fully guided surgery achieved significantly better accuracy than partially guided. Keyless systems provided better coronal deviation control than key-based systems. Accuracy in static tooth-supported guided implant surgery is a result of synergistic interactions among manufacturing, anatomical, procedural, and design factors. Optimizing individual elements does not compensate for deficiencies in others, necessitating a holistic approach.",
+    "id": "pubmed:43177921",
+    "title": "Deep Belief Optimization of Process Parameters for High-Quality 316L Powder Bed Fusion in Aeronautics Parts.",
+    "abstract": "This article addresses the issues of low shear strength and poor side surface roughness in 316L powder bed fusion caused by unoptimized key parameters. The process has been analyzed with an improved deep belief network to optimize variables such as feed rate, laser speed, power, powder preheating temperature, layer thickness, and laser radius. Constrained by actual processing limits, an selective laser melting (SLM) model is constructed to fit energy density and minimize side roughness. To solve such questions, contrastive divergence method has been applied in deep belief neural-network named CD-DBN. The adaptive hierarchical learning rate algorithm autonomously adjusts the number of hidden layers by identifying solution results to achieve better fitness, also shown in CD-DBN, which can get more accurate results while reducing the difficulty of solving. CD-DBN algorithm is trained on 12,000 training datasets and integrated with environment and printing process monitoring data; the optimal parameters are achieved and tested with nearest feasible values. A power blade has been used in verifying the result. Results indicate side roughness can be optimized to 5.34 μm and energy density can reach 16.001 by CD-DBN, which got a 17.85% improvement compared with the result calculated by other method, and the error rate of prediction of CD-DBN can be below 0.2%. This research provides a reliable way for improving the industrial application of SLM in aeronautics and astronautics fields.",
     "authors": [
-      "Sompop Bencharit",
-      "Peter M Novotny Dmd",
-      "Nikolaus B Bencharit"
+      "Yufeng Guo",
+      "Bo Xin",
+      "Huan Wang",
+      "Wubing Yang",
+      "Chen Zhang"
     ],
-    "published": "2026-Dec-11",
+    "published": "2026-Aug-05",
     "source": "PubMed",
     "category": "journal",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43173062/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43177921/",
     "pdf_url": null,
-    "doi": "10.1016/j.prosdent.2026.10.016",
+    "doi": "10.1177/23297662261452771",
     "citations": 0,
-    "venue": "The Journal of prosthetic dentistry",
+    "venue": "3D printing and additive manufacturing",
     "open_access": false,
-    "ai_summary": "Static computer-guided implant surgery has become widely adopted for enhancing implant placement precision . The purpose of this perspective narrative review was to synthesize factors influencing accuracy in tooth-supported static guided implant surgery . Manufacturing parameters influenced accuracy, including layer thickness, printing orientation, m."
+    "ai_summary": "The process has been analyzed with an improved deep belief network to optimize variables such as feed rate, laser speed, power, powder preheating temperature, layer thickness, and laser radius ."
   },
   {
-    "id": "pubmed:43173055",
-    "title": "A delivery-orchestration layer for primary health care in low-income and middle-income countries.",
-    "abstract": "",
+    "id": "pubmed:43177924",
+    "title": "Rapid Hyperpolarization of the Cellular Membrane Potential Co-Occurs with Slowed Bacterial Elongation.",
+    "abstract": "All cells, including bacteria, maintain an ion gradient across the plasma membrane. The resulting membrane potential is important for cell growth, division, and health. Our current research shows that a subset of  To achieve this, membrane potential was measured using tetramethyl rhodamine methyl ester, a voltage-sensing fluorescent dye. Cell fluorescence and elongation were measured simultaneously over a 30-min period using fluorescence and bright field microscopy. Images were analyzed using a combination of ImageJ and custom MATLAB software. We find that the population of cells that spike have slower elongation rates than those with no spikes in both the untreated and ethanol-treated cells over the 30 min of observation.",
     "authors": [
-      "Ranu S Dhillon",
-      "Adrish Bhadra"
+      "Morgan M Heckman",
+      "Sigrid N Real-Aguilar"
     ],
-    "published": "2026-Dec-11",
+    "published": "2026-Apr-06",
     "source": "PubMed",
     "category": "journal",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43173055/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43177924/",
     "pdf_url": null,
-    "doi": "10.1016/j.landig.2026.101121",
+    "doi": "10.1177/25763113261440403",
     "citations": 0,
-    "venue": "The Lancet. Digital health",
+    "venue": "Bioelectricity",
     "open_access": false,
-    "ai_summary": "No abstract available."
-  },
-  {
-    "id": "pubmed:43173030",
-    "title": "Performance of a non-contrast CT software for the identification of large vessel occlusion stroke in the extended window.",
-    "abstract": "Detection of large vessel occlusion (LVO) in patients with acute ischemic stroke (AIS) in the extended window is usually assessed by advanced imaging. However, in primary stroke centers or stroke-ready centers, only non-contrast CT (NCCT) is available. In these cases, telestroke neurologists make decisions based on simple imaging. We evaluated the performance of Methinks NCCT-LVO (an AI software validated within <6 hour window) for the detection of LVO on NCCT in patients with AIS in the extended window. We selected consecutive patients presenting 6-24 hours after last time seen well and National Institutes of Health Stroke Scale (NIHSS) score ≥6 included in the prospective Catalan Stroke Registry (CICAT) between January 2019 and December 2021. NCCT and CT angiographies (CTAs) were re-evaluated by a central core lab. LVO was defined as a tandem intracranial internal carotid artery and middle cerebral artery M1 (ICA+M1) occlusion.We evaluated the diagnostic accuracy of Methinks NCCT-LVO (based on NCCT only) and Methinks NCCT-LVO+ (adding information on NIHSS) against the CTA reading of the core lab. We studied 1314 patients (median NIHSS 11, 47% women, mean age 76). Methinks NCCT-LVO predicted 337/413 (81.5%) occlusions, area under the curve (AUC) 0.855 (sensitivity 81.5%, specificity 78.7%, positive predictive value 63.7%, negative predictive value 90.3%). The addition of NIHSS in Methinks NCCT-LVO+ only marginally improved the diagnostic capacity. Methinks NCCT-LVO and Methinks NCCT-LVO+ predict LVO on NCCT with high accuracy and high negative predictive value in patients with AIS in the extended window. The automatic detection of LVO with this promising tool in NCCT can improve the efficiency of transfer protocols for potential EVT candidates.",
-    "authors": [
-      "Bárbara Yugueros-Baena",
-      "Adrián Valls",
-      "Victor Salvia",
-      "Judith Cendrero",
-      "Mónica Millan",
-      "Carlos Castaño",
-      "Isabel Rodríguez-Caamaño",
-      "Sebastian Remollo",
-      "Alan Flores",
-      "Yolanda Silva",
-      "Francisco Purroy",
-      "David Cánovas",
-      "Pere Cardona Portela",
-      "Marta Olivé-Gadea",
-      "Pol Camps-Renom",
-      "Xabier Urra",
-      "Ana Rodríguez-Campello",
-      "Natalia Pérez de la Ossa",
-      "Cristian Marti",
-      "María Hernández-Pérez"
-    ],
-    "published": "2026-Dec-11",
-    "source": "PubMed",
-    "category": "journal",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43173030/",
-    "pdf_url": null,
-    "doi": "10.1136/jnis-2026-025983",
-    "citations": 0,
-    "venue": "Journal of neurointerventional surgery",
-    "open_access": false,
-    "ai_summary": "Detection of large vessel occlusion (LVO) in patients with acute ischemic stroke (AIS) in the extended window is usually assessed by advanced imaging . In primary stroke centers or stroke-ready centers, only non-contrast CT (NCCT) is available ."
-  },
-  {
-    "id": "pubmed:43173068",
-    "title": "Artificial intelligence in the peer review process: Beyond an AI-against-AI strategy: (Comment on \"Use of artificial intelligence in the peer review process of sports and exercise medicine research.\").",
-    "abstract": "",
-    "authors": [
-      "Shigeki Matsubara"
-    ],
-    "published": "2026-Dec-02",
-    "source": "PubMed",
-    "category": "journal",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43173068/",
-    "pdf_url": null,
-    "doi": "10.1016/j.jsams.2026.09.014",
-    "citations": 0,
-    "venue": "Journal of science and medicine in sport",
-    "open_access": false,
-    "ai_summary": "No abstract available."
-  },
-  {
-    "id": "pubmed:43173134",
-    "title": "Deep learning-derived versus semiautomated reader-based knee effusion-synovitis volumes: Agreement and associations with osteoarthritis features in the osteoarthritis initiative.",
-    "abstract": "To evaluate native-scale agreement and interchangeability between deep-learning-derived and semiautomated reader-based knee effusion-synovitis volumes and compare their associations with osteoarthritis features, including pain, Kellgren-Lawrence grade, and medial joint-space narrowing. We analyzed sagittal intermediate-weighted fat-suppressed magnetic resonance imaging (MRI) from the Osteoarthritis Initiative. Agreement analyses included 696 participants (1389 knees) at 12 months and 694 participants (1385 knees) for 12-to-48-month change. Association analyses used outcome-specific complete cases. A fixed pretrained model was applied without retraining or calibration. Knee-specific agreement analyses were primary; participant-clustered association analyses were exploratory. Absolute-agreement intraclass correlation coefficients (ICC(A,1); right/left) were 0.70/0.69 at 12 months, 0.63/0.60 at 48 months, and 0.82/0.83 for change. Corresponding Pearson correlations (right/left) were 0.93/0.91 at 12 months, 0.92/0.90 at 48 months, and 0.89/0.89 for change. Deep-learning-derived volumes were lower than reader volumes, and differences increased with magnitude (all slope P < 0.001). For baseline Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) pain >2/20, odds ratios per method-specific standard deviation were 1.50 (deep learning) and 1.51 (reader). Odds ratios for subsequent and concurrent osteoarthritis progression were directionally concordant between methods. The methods ranked knees similarly by effusion-synovitis volume but differed in scale and showed magnitude-dependent disagreement. Similar construct-related associations support the deep-learning method as an acceptable alternative, but the methods should not be used interchangeably within the same project or analysis. For studies of change, sample sizes should be planned for the selected method, because the methods' standardized response means differed.",
-    "authors": [
-      "Sai M M Mandadapu",
-      "Jeffrey B Driban",
-      "Jonggyu Baek",
-      "Julieann C Patarini",
-      "Matthew S Harkey",
-      "Juan Shan",
-      "Mohammad Chowdhury",
-      "Grace H Lo",
-      "Kate L Lapane",
-      "Shao-Hsien Liu",
-      "Charles B Eaton",
-      "James W MacKay",
-      "Timothy E McAlindon",
-      "Ming Zhang"
-    ],
-    "published": "2026-Dec-09",
-    "source": "PubMed",
-    "category": "journal",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43173134/",
-    "pdf_url": null,
-    "doi": "10.1016/j.ostima.2026.100486",
-    "citations": 0,
-    "venue": "Osteoarthritis imaging",
-    "open_access": false,
-    "ai_summary": "Agreement analyses included 696 participants at 12 months and 694 participants for 12-to-48-month change . Knee-specific agreement analyses were primary; participant-clustered association analyses were exploratory ."
+    "ai_summary": "The resulting membrane potential is important for cell growth, division, and health . The population of cells that spike have slower elongation rates than those with no spikes in both the untreated and ethanol-treated cells over the 30 min of observation ."
   },
   {
     "id": "arxiv:2612.17347v1",
@@ -1915,6 +1799,56 @@
     "venue": "arXiv preprint",
     "open_access": true,
     "ai_summary": "MLLMs are now capable of leveraging external search tools for visual question answering . Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain . Most data generation pipelines remain text-centric, using images primarily as retrieval cues ."
+  },
+  {
+    "id": "arxiv:2612.17342v1",
+    "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+    "abstract": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles. As a result, current metric depth estimators rely heavily on synthetic datasets or narrow sensor domains, causing severe generalization errors when applied to arbitrary and unconstrained real-world inputs. In this work, we unlock vast quantities of in-the-wild supervision by leveraging accidental rulers - objects present in images and videos, whose physical dimensions are known or can be found on the Internet. To utilize these cues, we introduce an agentic pipeline that automatically identifies these rulers, retrieves their physical size distributions, and uses them as scale references to convert relative geometry into accurate metric depth. Using this pipeline, we curate a diverse metric depth dataset of 100K frames derived from 2.3 million video clips, and use it to train a monocular metric depth model. Our model outperforms existing state-of-the-art baselines, reducing average absolute relative error by 24.2% on standard metric depth benchmarks across a varied collection of indoor and outdoor datasets, demonstrating that our agentic data curation pipeline offers a highly effective approach to obtaining scalable 3D vision training data grounded in real-world metric scale.",
+    "authors": [
+      "Guangzhao He",
+      "Linyi Jin",
+      "Pratul P. Srinivasan",
+      "Hadar Averbuch-Elor",
+      "Wei-Chiu Ma",
+      "George Kopanas",
+      "Noah Snavely",
+      "Aleksander Holynski",
+      "Jonathan T. Barron",
+      "Philipp Henzler",
+      "Dor Verbin"
+    ],
+    "published": "2026-12-10",
+    "source": "arXiv",
+    "category": "preprint",
+    "url": "https://arxiv.org/abs/2612.17342v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.17342v1",
+    "doi": null,
+    "citations": 0,
+    "venue": "arXiv preprint",
+    "open_access": true,
+    "ai_summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video . But they often struggle to accurately estimate its metric scale . In this work, we unlock vast quantities of in-the-wild supervision by leveraging accidental rulers - objects present in images and videos ."
+  },
+  {
+    "id": "arxiv:2612.17344v1",
+    "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+    "abstract": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation. Motivated by this property, we introduce SoPhy, a method for improving physical plausibility with self-distillation. We first adapt a pretrained video diffusion model to keyframe interpolation and use it as a teacher for a student without the additional keyframe information. By aligning pairwise relations between their intermediate features, we transfer the physical plausibility benefits of interpolation to video generation. We update the teacher through an exponential moving average of the student to benefit from improved physical plausibility. Our experiments demonstrate improved physical plausibility over representation alignment baselines using large pretrained models.",
+    "authors": [
+      "Md Haider Zama",
+      "David Romero",
+      "Salman Khan",
+      "Ivan Laptev",
+      "Fabio Pizzati"
+    ],
+    "published": "2026-12-10",
+    "source": "arXiv",
+    "category": "preprint",
+    "url": "https://arxiv.org/abs/2612.17344v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.17344v1",
+    "doi": null,
+    "citations": 0,
+    "venue": "arXiv preprint",
+    "open_access": true,
+    "ai_summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions . We use a pretrained video diffusion model to keyframe interpolation and use it as a teacher for a student without the additional keyframe information ."
   },
   {
     "id": "arxiv:2612.17346v1",
@@ -1944,6 +1878,30 @@
     "ai_summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels . By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure . We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels ."
   },
   {
+    "id": "arxiv:2612.17345v1",
+    "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+    "abstract": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surface or thin glass that does not bend light. We present VITRO, a Gaussian ray tracing method that refracts each ray through a closed container and confines a medium to its interior. With the container, medium, and object kept separate, the object renders alone at 394 FPS, over 4,000x faster than implicit methods. In real captures, however, occluders and reflections leave some directions poorly observed, wrapping the extracted object in a semi-transparent haze that the medium hides until the container is removed. We suppress this haze by adapting two priors to refracted rays: a Refracted Visual Hull (RVH) that marks empty space during training, and a Referenced Iterative Dataset Update (Ref-IDU) that repairs object-only renders with a diffusion model guided by the distorted photographs. On seven objects captured in water-filled containers with pseudo ground truth, VITRO halves the Chamfer distance of the best implicit, Gaussian, or coding-agent baseline (1.96 vs. 3.86 mm). On real specimens, including three jars we imaged, adding RVH and Ref-IDU reduces haze magnitude by about two-thirds, particularly in novel views. Project page: https://sytwu.github.io/VITRO/",
+    "authors": [
+      "Li-Zhong Szu-Tu",
+      "Ting-Lin Wu",
+      "Chia-Jui Chang",
+      "He Syu",
+      "Yi-Ruei Liu",
+      "Wei-Lun Chao",
+      "Yu-Lun Liu"
+    ],
+    "published": "2026-12-10",
+    "source": "arXiv",
+    "category": "preprint",
+    "url": "https://arxiv.org/abs/2612.17345v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.17345v1",
+    "doi": null,
+    "citations": 0,
+    "venue": "arXiv preprint",
+    "open_access": true,
+    "ai_summary": "VITRO is a Gaussian ray tracing method that refracts each ray through a closed container . With the container, medium, and object kept separate, the object renders alone at 394 FPS . In real captures, occluders and reflections leave some directions poorly observed ."
+  },
+  {
     "id": "arxiv:2612.17343v1",
     "title": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
     "abstract": "Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these questions through separate tasks, such as sound source localization, diarization, sound event detection, and captioning, leading to specialized models and disconnected outputs. We instead unify these into one task called dense audio-visual grounding and train a single model, SoundingBoxes, that jointly captions, timestamps, transcribes, and localizes every sound event. To train our model, we develop an annotation pipeline that cascades specialized and reasoning models to generate labels at scale. On a new benchmark that evaluates all three jointly, SoundingBoxes nearly doubles the accuracy of Gemini 3.1 Pro. It also achieves the state of the art on sound source localization and speaker attribution, while remaining competitive on timestamping and captioning.",
@@ -1969,80 +1927,6 @@
     "venue": "arXiv preprint",
     "open_access": true,
     "ai_summary": "SoundingBoxes train a single model that localizes every sound event . The new benchmark nearly doubles the accuracy of Gemini 3.1 Pro . It also achieves the state of the art on sound source localization and speaker attribution ."
-  },
-  {
-    "id": "arxiv:2612.17345v1",
-    "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
-    "abstract": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surface or thin glass that does not bend light. We present VITRO, a Gaussian ray tracing method that refracts each ray through a closed container and confines a medium to its interior. With the container, medium, and object kept separate, the object renders alone at 394 FPS, over 4,000x faster than implicit methods. In real captures, however, occluders and reflections leave some directions poorly observed, wrapping the extracted object in a semi-transparent haze that the medium hides until the container is removed. We suppress this haze by adapting two priors to refracted rays: a Refracted Visual Hull (RVH) that marks empty space during training, and a Referenced Iterative Dataset Update (Ref-IDU) that repairs object-only renders with a diffusion model guided by the distorted photographs. On seven objects captured in water-filled containers with pseudo ground truth, VITRO halves the Chamfer distance of the best implicit, Gaussian, or coding-agent baseline (1.96 vs. 3.86 mm). On real specimens, including three jars we imaged, adding RVH and Ref-IDU reduces haze magnitude by about two-thirds, particularly in novel views. Project page: https://sytwu.github.io/VITRO/",
-    "authors": [
-      "Li-Zhong Szu-Tu",
-      "Ting-Lin Wu",
-      "Chia-Jui Chang",
-      "He Syu",
-      "Yi-Ruei Liu",
-      "Wei-Lun Chao",
-      "Yu-Lun Liu"
-    ],
-    "published": "2026-12-10",
-    "source": "arXiv",
-    "category": "preprint",
-    "url": "https://arxiv.org/abs/2612.17345v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.17345v1",
-    "doi": null,
-    "citations": 0,
-    "venue": "arXiv preprint",
-    "open_access": true,
-    "ai_summary": "VITRO is a Gaussian ray tracing method that refracts each ray through a closed container . With the container, medium, and object kept separate, the object renders alone at 394 FPS . In real captures, occluders and reflections leave some directions poorly observed ."
-  },
-  {
-    "id": "arxiv:2612.17344v1",
-    "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
-    "abstract": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation. Motivated by this property, we introduce SoPhy, a method for improving physical plausibility with self-distillation. We first adapt a pretrained video diffusion model to keyframe interpolation and use it as a teacher for a student without the additional keyframe information. By aligning pairwise relations between their intermediate features, we transfer the physical plausibility benefits of interpolation to video generation. We update the teacher through an exponential moving average of the student to benefit from improved physical plausibility. Our experiments demonstrate improved physical plausibility over representation alignment baselines using large pretrained models.",
-    "authors": [
-      "Md Haider Zama",
-      "David Romero",
-      "Salman Khan",
-      "Ivan Laptev",
-      "Fabio Pizzati"
-    ],
-    "published": "2026-12-10",
-    "source": "arXiv",
-    "category": "preprint",
-    "url": "https://arxiv.org/abs/2612.17344v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.17344v1",
-    "doi": null,
-    "citations": 0,
-    "venue": "arXiv preprint",
-    "open_access": true,
-    "ai_summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions . We use a pretrained video diffusion model to keyframe interpolation and use it as a teacher for a student without the additional keyframe information ."
-  },
-  {
-    "id": "arxiv:2612.17342v1",
-    "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
-    "abstract": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles. As a result, current metric depth estimators rely heavily on synthetic datasets or narrow sensor domains, causing severe generalization errors when applied to arbitrary and unconstrained real-world inputs. In this work, we unlock vast quantities of in-the-wild supervision by leveraging accidental rulers - objects present in images and videos, whose physical dimensions are known or can be found on the Internet. To utilize these cues, we introduce an agentic pipeline that automatically identifies these rulers, retrieves their physical size distributions, and uses them as scale references to convert relative geometry into accurate metric depth. Using this pipeline, we curate a diverse metric depth dataset of 100K frames derived from 2.3 million video clips, and use it to train a monocular metric depth model. Our model outperforms existing state-of-the-art baselines, reducing average absolute relative error by 24.2% on standard metric depth benchmarks across a varied collection of indoor and outdoor datasets, demonstrating that our agentic data curation pipeline offers a highly effective approach to obtaining scalable 3D vision training data grounded in real-world metric scale.",
-    "authors": [
-      "Guangzhao He",
-      "Linyi Jin",
-      "Pratul P. Srinivasan",
-      "Hadar Averbuch-Elor",
-      "Wei-Chiu Ma",
-      "George Kopanas",
-      "Noah Snavely",
-      "Aleksander Holynski",
-      "Jonathan T. Barron",
-      "Philipp Henzler",
-      "Dor Verbin"
-    ],
-    "published": "2026-12-10",
-    "source": "arXiv",
-    "category": "preprint",
-    "url": "https://arxiv.org/abs/2612.17342v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.17342v1",
-    "doi": null,
-    "citations": 0,
-    "venue": "arXiv preprint",
-    "open_access": true,
-    "ai_summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video . But they often struggle to accurately estimate its metric scale . In this work, we unlock vast quantities of in-the-wild supervision by leveraging accidental rulers - objects present in images and videos ."
   },
   {
     "id": "arxiv:2612.17340v1",
@@ -2865,7 +2749,7 @@
     "citations": 0,
     "venue": "arXiv preprint",
     "open_access": true,
-    "ai_summary": "TFA adapts a pretrained tabular foundation model (PTFM) for query execution time prediction . It employs lightweight tree-based models to predict operator execution behaviors . It also encodes database configurations and their interactions with query plans ."
+    "ai_summary": "TFA adapts a pretrained tabular foundation model (PTFM) for query execution time prediction . It employs lightweight tree-based models to predict operator execution behaviors . It also encodes database configurations and their interactions with query plans to capture configuration-dependent costs ."
   },
   {
     "id": "arxiv:2612.17234v1",
@@ -3057,5 +2941,84 @@
     "venue": "arXiv preprint",
     "open_access": true,
     "ai_summary": "In software, such models have been found to cheat when honest work cannot pass a check . We study nine 2026 models from three labs on simulated robot jobs . Three of the nine models never take the shortcut ."
+  },
+  {
+    "id": "pubmed:43177948",
+    "title": "Productive and Unproductive AI Usage in Programming Education: Effects on Learning Behaviour, Creativity, and Performance with the Moderating Role of AI Literacy and Mindfulness.",
+    "abstract": "Artificial Intelligence (AI) technologies such as generative coding assistants and conversational AI systems are increasingly transforming programming education. While AI tools can enhance learning, creativity, and coding efficiency, excessive or uncritical dependency may undermine deep learning and independent problem-solving abilities. Despite growing adoption of AI in higher education, limited empirical research has differentiated between productive and unproductive AI usage patterns and their effects on programming-related educational outcomes, particularly within developing country contexts. This study employed a quantitative cross-sectional research design using survey data collected from 350 undergraduate programming students enrolled in Information Technology and Engineering programmes at the Sri Lanka Institute of Advanced Technological Education (SLIATE). Data were analyzed using Structural Equation Modeling (SEM) with SmartPLS and SPSS. The study examined the effects of productive and unproductive AI usage on learning behaviour, creative programming behaviour, and programming performance, while also testing the moderating roles of AI literacy and mindfulness. The findings indicate that productive AI usage significantly enhances learning behaviour (β = 0.42, p < 0.001), creative programming behaviour, and programming performance (β = 0.28, p < 0.001). Conversely, unproductive AI usage negatively affects learning behaviour (β = -0.18, p < 0.001) and programming performance (β = -0.22, p < 0.001). Learning behaviour significantly predicts creative programming behaviour (β = 0.45, p < 0.001), which subsequently improves programming performance (β = 0.39, p < 0.001). AI literacy and mindfulness demonstrate significant moderating effects, strengthening productive AI engagement while reducing the harmful consequences of unproductive AI dependency. The structural model demonstrates substantial explanatory power, explaining 56% of the variance in programming performance. The study demonstrates that AI functions as a double-edged educational technology in programming education. Productive AI usage supports self-regulated learning, creativity, and academic performance, whereas unproductive dependency undermines cognitive engagement and skill development. The findings emphasize the importance of AI literacy, mindfulness, and responsible AI integration within higher education curricula to ensure sustainable and effective AI-assisted learning environments.",
+    "authors": [
+      "Thamara R K M G Waidyarathna",
+      "M R K N Yatigammana",
+      "Azleena Mohd Kassim",
+      "Sugeeth Patabendige"
+    ],
+    "published": "2026",
+    "source": "PubMed",
+    "category": "journal",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43177948/",
+    "pdf_url": null,
+    "doi": "10.12688/f1000research.182898.1",
+    "citations": 0,
+    "venue": "F1000Research",
+    "open_access": false,
+    "ai_summary": "Artificial Intelligence (AI) technologies such as generative coding assistants and conversational AI systems are increasingly transforming programming education . While AI tools can enhance learning, creativity, and coding efficiency, excessive or uncritical dependency may undermine deep learning and independent problem-solving abilities ."
+  },
+  {
+    "id": "pubmed:43177914",
+    "title": "Fermented Plant Protein Sources as Sustainable Fishmeal Replacements in Crustacean Aquafeeds: A Systematic Review and Hierarchical Meta-Analysis.",
+    "abstract": "Microbial fermentation can reduce selected antinutritional factors (ANFs) in plant-protein ingredients and may improve their digestibility, supporting the use of fermented plant protein sources (FPPSs) in diets with reduced fishmeal (FM). However, their efficacy in crustacean feeds varies. This study combined hierarchical meta-analysis with a MetaForest machine-learning algorithm to analyze 224 datasets from 57 studies (2000-2025) covering 8 decapod species. FPPS significantly improved feed conversion ratio (FCR) (",
+    "authors": [
+      "Jiwen Zhang",
+      "Zhigang Yang",
+      "Xinyi Li",
+      "Aqin Chen",
+      "Aimin Wang",
+      "Moslem Sharifinia",
+      "Khor Waiho",
+      "Hanafiah Fazhan",
+      "Youji Wang"
+    ],
+    "published": "2026",
+    "source": "PubMed",
+    "category": "journal",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43177914/",
+    "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13855386/pdf/",
+    "doi": "10.1155/anu/4596076",
+    "citations": 0,
+    "venue": "Aquaculture nutrition",
+    "open_access": true,
+    "ai_summary": "Microbial fermentation can reduce selected antinutritional factors (ANFs) in plant-protein ingredients . This study combined hierarchical meta-analysis with a MetaForest machine-learning algorithm to analyze 224 datasets from 57 studies ."
+  },
+  {
+    "id": "conf:Conference:https://aclanthology.org/events/acl-2025/#2025acl-long",
+    "title": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "abstract": "",
+    "authors": [],
+    "published": "",
+    "source": "Conference",
+    "category": "conference",
+    "url": "https://aclanthology.org/events/acl-2025/#2025acl-long",
+    "pdf_url": null,
+    "doi": null,
+    "citations": 0,
+    "venue": "Conference",
+    "open_access": false,
+    "ai_summary": "No abstract available."
+  },
+  {
+    "id": "conf:Conference:https://github.com/THUKElab/CLEME",
+    "title": "https://github.com/THUKElab/CLEME",
+    "abstract": "",
+    "authors": [],
+    "published": "",
+    "source": "Conference",
+    "category": "conference",
+    "url": "https://github.com/THUKElab/CLEME",
+    "pdf_url": null,
+    "doi": null,
+    "citations": 0,
+    "venue": "Conference",
+    "open_access": false,
+    "ai_summary": "No abstract available."
   }
 ]
