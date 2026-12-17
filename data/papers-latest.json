@@ -108,22 +108,6 @@
     "ai_summary": "No abstract available."
   },
   {
-    "id": "crossref:10.3998/mjcsl.11105",
-    "title": "Title Pending 11105",
-    "abstract": "",
-    "authors": [],
-    "published": "2036",
-    "source": "Crossref",
-    "category": "index",
-    "url": "https://doi.org/10.3998/mjcsl.11105",
-    "pdf_url": null,
-    "doi": "10.3998/mjcsl.11105",
-    "citations": 0,
-    "venue": "Michigan Journal of Community Service Learning",
-    "open_access": false,
-    "ai_summary": "No abstract available."
-  },
-  {
     "id": "crossref:10.3998/mjcsl.9799",
     "title": "Title Pending 9799",
     "abstract": "",
@@ -156,6 +140,22 @@
     "ai_summary": "No abstract available."
   },
   {
+    "id": "crossref:10.3998/mjcsl.11105",
+    "title": "Title Pending 11105",
+    "abstract": "",
+    "authors": [],
+    "published": "2036",
+    "source": "Crossref",
+    "category": "index",
+    "url": "https://doi.org/10.3998/mjcsl.11105",
+    "pdf_url": null,
+    "doi": "10.3998/mjcsl.11105",
+    "citations": 0,
+    "venue": "Michigan Journal of Community Service Learning",
+    "open_access": false,
+    "ai_summary": "No abstract available."
+  },
+  {
     "id": "crossref:10.3998/mjcsl.8122",
     "title": "Title Pending 8122",
     "abstract": "",
@@ -164,11 +164,11 @@
     "source": "Crossref",
     "category": "index",
     "url": "https://doi.org/10.3998/mjcsl.8122",
-    "pdf_url": "https://doi.org/10.3998/mjcsl.8122",
+    "pdf_url": null,
     "doi": "10.3998/mjcsl.8122",
     "citations": 0,
     "venue": "Michigan Journal of Community Service Learning",
-    "open_access": true,
+    "open_access": false,
     "ai_summary": "No abstract available."
   },
   {
@@ -196,11 +196,11 @@
     "source": "Crossref",
     "category": "index",
     "url": "https://doi.org/10.21825/ewopinpractice.94703",
-    "pdf_url": null,
+    "pdf_url": "https://openjournals.ugent.be/ewopinpractice/article/id/94703/download/pdf/",
     "doi": "10.21825/ewopinpractice.94703",
     "citations": 0,
     "venue": "EWOP in Practice",
-    "open_access": false,
+    "open_access": true,
     "ai_summary": "No abstract available."
   },
   {
@@ -236,22 +236,6 @@
     "ai_summary": "No abstract available."
   },
   {
-    "id": "crossref:10.3998/mjcsl.4120",
-    "title": "Title Pending 4120",
-    "abstract": "",
-    "authors": [],
-    "published": "2033",
-    "source": "Crossref",
-    "category": "index",
-    "url": "https://doi.org/10.3998/mjcsl.4120",
-    "pdf_url": "http://dx.doi.org/10.3998/mjcsl.4120",
-    "doi": "10.3998/mjcsl.4120",
-    "citations": 0,
-    "venue": "Michigan Journal of Community Service Learning",
-    "open_access": true,
-    "ai_summary": "No abstract available."
-  },
-  {
     "id": "crossref:10.3998/mjcsl.3643",
     "title": "Title Pending 3643",
     "abstract": "",
@@ -268,6 +252,22 @@
     "ai_summary": "No abstract available."
   },
   {
+    "id": "crossref:10.3998/mjcsl.4120",
+    "title": "Title Pending 4120",
+    "abstract": "",
+    "authors": [],
+    "published": "2033",
+    "source": "Crossref",
+    "category": "index",
+    "url": "https://doi.org/10.3998/mjcsl.4120",
+    "pdf_url": null,
+    "doi": "10.3998/mjcsl.4120",
+    "citations": 0,
+    "venue": "Michigan Journal of Community Service Learning",
+    "open_access": false,
+    "ai_summary": "No abstract available."
+  },
+  {
     "id": "crossref:10.3998/mjcsl.2741",
     "title": "Title Pending 2741",
     "abstract": "",
@@ -276,11 +276,11 @@
     "source": "Crossref",
     "category": "index",
     "url": "https://doi.org/10.3998/mjcsl.2741",
-    "pdf_url": "https://doi.org/10.3998/mjcsl.2741",
+    "pdf_url": null,
     "doi": "10.3998/mjcsl.2741",
     "citations": 0,
     "venue": "Michigan Journal of Community Service Learning",
-    "open_access": true,
+    "open_access": false,
     "ai_summary": "No abstract available."
   },
   {
@@ -368,6 +368,24 @@
     "ai_summary": "No abstract available."
   },
   {
+    "id": "crossref:10.67805/jgrms.v2i9.156",
+    "title": "A Review of Phishing Detection Techniques Using Machine Learning and Natural Language Processing",
+    "abstract": "<jats:p>The goal of phishing attacks, which rank high among cyber risks, is to steal sensitive information (such as login passwords, financial data, and more) from unsuspecting people and companies. Blacklist, whitelist, rule, heuristic, and signature-based detection methods are no longer suitable due to the rising sophistication of phishing schemes. As a result, ML, DL, and NLP are rapidly becoming into effective instruments for detecting both well-known and brand-new forms of phishing. Background on phishing assaults, old ways of detecting them, and recent advances in intelligent phishing detection are all included in this article. It delves into several machine learning algorithms such as decision tree, LSTM, ANN, CNN, and RNN, as well as deep learning models like KNN, NB, and SVM. Also, natural language processing methods including word embedding, sentiment analysis, text categorization, and tokenization are explored with the aim of detecting phishing material. Presenting a comprehensive, precise, and up-to-the-minute phishing detection system is the ultimate goal of this study, which focuses on machine learning frameworks, performance indicators, present obstacles, and future research directions.</jats:p>",
+    "authors": [
+      "Dr. Sunita Dixit"
+    ],
+    "published": "2029",
+    "source": "Crossref",
+    "category": "index",
+    "url": "https://doi.org/10.67805/jgrms.v2i9.156",
+    "pdf_url": null,
+    "doi": "10.67805/jgrms.v2i9.156",
+    "citations": 0,
+    "venue": "Journal of Global Research in Multidisciplinary Studies(JGRMS)",
+    "open_access": false,
+    "ai_summary": "ML, DL, and NLP are rapidly becoming into effective instruments for detecting both well-known and brand-new forms of phishing . Background on phishing assaults and old ways of detecting them are all included in this article ."
+  },
+  {
     "id": "crossref:10.70239/arsu.2026.t85.n3.07",
     "title": "HYBRID NETWORK INTRUSION DETECTION SYSTEM BASED ON SIGNATURE ANALYSIS AND MACHINE LEARNING METHODS",
     "abstract": "<jats:p>In the context of increasing complexity of modern network infrastructures and the growing number of cyberattacks, improving the effectiveness of intrusion detection systems is a highly relevant task. The aim of this work is to develop and investigate a hybrid approach to network attack detection based on a combination of signature-based analysis and intelligent machine learning methods.  The research methods include analysis of requirements for anomaly detection systems, comparative analysis of existing solutions, design of a hybrid system architecture, and experimental modeling using multiclass classification of network traffic. The results demonstrate that integrating a neural model with a traditional detection system improves attack detection coverage and reduces the number of false positives.  The practical significance of the study lies in the possibility of deploying the proposed architecture in real corporate networks, while the theoretical significance consists in substantiating the effectiveness of a hybrid approach to traffic analysis. Future research directions include adaptive model training and expansion of the range of detectable attacks.</jats:p>",
@@ -390,22 +408,43 @@
     "ai_summary": "The aim of this work is to develop and investigate a hybrid approach to network attack detection based on signature-based analysis and intelligent machine learning methods . The practical significance of the study lies in the possibility of deploying the proposed architecture in real corporate networks ."
   },
   {
-    "id": "crossref:10.67805/jgrms.v2i9.156",
-    "title": "A Review of Phishing Detection Techniques Using Machine Learning and Natural Language Processing",
-    "abstract": "<jats:p>The goal of phishing attacks, which rank high among cyber risks, is to steal sensitive information (such as login passwords, financial data, and more) from unsuspecting people and companies. Blacklist, whitelist, rule, heuristic, and signature-based detection methods are no longer suitable due to the rising sophistication of phishing schemes. As a result, ML, DL, and NLP are rapidly becoming into effective instruments for detecting both well-known and brand-new forms of phishing. Background on phishing assaults, old ways of detecting them, and recent advances in intelligent phishing detection are all included in this article. It delves into several machine learning algorithms such as decision tree, LSTM, ANN, CNN, and RNN, as well as deep learning models like KNN, NB, and SVM. Also, natural language processing methods including word embedding, sentiment analysis, text categorization, and tokenization are explored with the aim of detecting phishing material. Presenting a comprehensive, precise, and up-to-the-minute phishing detection system is the ultimate goal of this study, which focuses on machine learning frameworks, performance indicators, present obstacles, and future research directions.</jats:p>",
+    "id": "crossref:10.5705/ss.202025.0406",
+    "title": "Distributed Learning of Single Index Model with Differential Privacy and Massive Data",
+    "abstract": "",
     "authors": [
-      "Dr. Sunita Dixit"
+      "Fode Zhang",
+      "Lingrui Wang",
+      "Hua Liang"
     ],
     "published": "2029",
     "source": "Crossref",
     "category": "index",
-    "url": "https://doi.org/10.67805/jgrms.v2i9.156",
+    "url": "https://doi.org/10.5705/ss.202025.0406",
     "pdf_url": null,
-    "doi": "10.67805/jgrms.v2i9.156",
+    "doi": "10.5705/ss.202025.0406",
     "citations": 0,
-    "venue": "Journal of Global Research in Multidisciplinary Studies(JGRMS)",
+    "venue": "Statistica Sinica",
     "open_access": false,
-    "ai_summary": "ML, DL, and NLP are rapidly becoming into effective instruments for detecting both well-known and brand-new forms of phishing . Background on phishing assaults and old ways of detecting them are all included in this article ."
+    "ai_summary": "No abstract available."
+  },
+  {
+    "id": "crossref:10.5705/ss.202025.0275",
+    "title": "Efficient Learning of Sparse Differential Networks in Multi-Source Non-Paranormal Models",
+    "abstract": "",
+    "authors": [
+      "Mojtaba Nikahd",
+      "Seyed Abolfazl Motahari"
+    ],
+    "published": "2029",
+    "source": "Crossref",
+    "category": "index",
+    "url": "https://doi.org/10.5705/ss.202025.0275",
+    "pdf_url": "https://doi.org/10.5705/ss.202025.0275",
+    "doi": "10.5705/ss.202025.0275",
+    "citations": 0,
+    "venue": "Statistica Sinica",
+    "open_access": true,
+    "ai_summary": "No abstract available."
   },
   {
     "id": "crossref:10.5705/ss.202025.0314",
@@ -429,60 +468,23 @@
     "ai_summary": "No abstract available."
   },
   {
-    "id": "crossref:10.5705/ss.202025.0275",
-    "title": "Efficient Learning of Sparse Differential Networks in Multi-Source Non-Paranormal Models",
+    "id": "crossref:10.5705/ss.202026.0109",
+    "title": "Inference for Extreme Value Index Through Individualized Fusion Learning",
     "abstract": "",
     "authors": [
-      "Mojtaba Nikahd",
-      "Seyed Abolfazl Motahari"
+      "Hongfang Sun",
+      "Yu Chen",
+      "Tao Xu",
+      "Zhengjun Zhang"
     ],
     "published": "2029",
     "source": "Crossref",
     "category": "index",
-    "url": "https://doi.org/10.5705/ss.202025.0275",
+    "url": "https://doi.org/10.5705/ss.202026.0109",
     "pdf_url": null,
-    "doi": "10.5705/ss.202025.0275",
+    "doi": "10.5705/ss.202026.0109",
     "citations": 0,
     "venue": "Statistica Sinica",
-    "open_access": false,
-    "ai_summary": "No abstract available."
-  },
-  {
-    "id": "crossref:10.5705/ss.202025.0406",
-    "title": "Distributed Learning of Single Index Model with Differential Privacy and Massive Data",
-    "abstract": "",
-    "authors": [
-      "Fode Zhang",
-      "Lingrui Wang",
-      "Hua Liang"
-    ],
-    "published": "2029",
-    "source": "Crossref",
-    "category": "index",
-    "url": "https://doi.org/10.5705/ss.202025.0406",
-    "pdf_url": null,
-    "doi": "10.5705/ss.202025.0406",
-    "citations": 0,
-    "venue": "Statistica Sinica",
-    "open_access": false,
-    "ai_summary": "No abstract available."
-  },
-  {
-    "id": "crossref:10.1504/ijmlo.2029.10082439",
-    "title": "Designing reflective learning support in a cross-device simulation game environment: evidence from agricultural higher education",
-    "abstract": "",
-    "authors": [
-      "Sasipim Poompimol",
-      "Patcharin Panjaburee"
-    ],
-    "published": "2029",
-    "source": "Crossref",
-    "category": "index",
-    "url": "https://doi.org/10.1504/ijmlo.2029.10082439",
-    "pdf_url": null,
-    "doi": "10.1504/ijmlo.2029.10082439",
-    "citations": 0,
-    "venue": "International Journal of Mobile Learning and Organisation",
     "open_access": false,
     "ai_summary": "No abstract available."
   },
@@ -508,6 +510,25 @@
     "ai_summary": "No abstract available."
   },
   {
+    "id": "crossref:10.1504/ijmlo.2029.10082439",
+    "title": "Designing reflective learning support in a cross-device simulation game environment: evidence from agricultural higher education",
+    "abstract": "",
+    "authors": [
+      "Sasipim Poompimol",
+      "Patcharin Panjaburee"
+    ],
+    "published": "2029",
+    "source": "Crossref",
+    "category": "index",
+    "url": "https://doi.org/10.1504/ijmlo.2029.10082439",
+    "pdf_url": null,
+    "doi": "10.1504/ijmlo.2029.10082439",
+    "citations": 0,
+    "venue": "International Journal of Mobile Learning and Organisation",
+    "open_access": false,
+    "ai_summary": "No abstract available."
+  },
+  {
     "id": "crossref:10.5705/ss.202025.0457",
     "title": "Sparse Additive Off-policy Evaluation for Reinforcement Learning with Potentially Limited Number of Trajectories",
     "abstract": "",
@@ -523,27 +544,6 @@
     "url": "https://doi.org/10.5705/ss.202025.0457",
     "pdf_url": null,
     "doi": "10.5705/ss.202025.0457",
-    "citations": 0,
-    "venue": "Statistica Sinica",
-    "open_access": false,
-    "ai_summary": "No abstract available."
-  },
-  {
-    "id": "crossref:10.5705/ss.202026.0109",
-    "title": "Inference for Extreme Value Index Through Individualized Fusion Learning",
-    "abstract": "",
-    "authors": [
-      "Hongfang Sun",
-      "Yu Chen",
-      "Tao Xu",
-      "Zhengjun Zhang"
-    ],
-    "published": "2029",
-    "source": "Crossref",
-    "category": "index",
-    "url": "https://doi.org/10.5705/ss.202026.0109",
-    "pdf_url": null,
-    "doi": "10.5705/ss.202026.0109",
     "citations": 0,
     "venue": "Statistica Sinica",
     "open_access": false,
@@ -1683,27 +1683,6 @@
     "ai_summary": "Sludge dewatering is an essential process in sludge disposal to reduce the volume and improve the efficiency of final disposal . Machine learning models for sludgeDewatering were developed in this study . All models showed good prediction accuracy on the test dataset with a correlation coefficient of more than 0.9.9 ."
   },
   {
-    "id": "pubmed:43196991",
-    "title": "Consideration of Equity Factors in Conversational Systems: Cross-Sectional Comparative Study of AI-Generated Responses to Hypothetical Clinical Scenarios.",
-    "abstract": "AI-enabled conversational tools are increasingly used for health information and clinical decision support. Concerns persist regarding systematic bias, limited transparency, and the potential to exacerbate health inequity in real-world use-avoidable differences in clinical outcomes caused by socioeconomic and structural determinants. Empirical evaluation of how these tools operationalize equity-relevant factors in clinical scenarios remains limited. We aimed to compare the inclusion of equity considerations across widely used AI tools in response to standardized health queries. In this exploratory cross-sectional comparative study, we developed hypothetical clinical and health information scenarios reflecting patient and clinician perspectives across clinical situations. Responses (245 in total) were generated using multiple widely used AI tools (ChatGPT, Claude, Copilot, DeepSeek, Doubao, Gemini, and Grok). Queries were standardized, and geolocation was controlled across 7 culturally distinct countries to minimize localization effects. Responses were assessed using a proposed structured framework including equity-relevant factors (age, sex or gender, ethnicity, socioeconomic context, and access to care), clarity of clinical guidance, and specification of nondiagnostic outputs, and data were analyzed using descriptive statistics combining countries, resulting in 35 prompts per equity-relevant factor. Prompts were run once and scored by a health determinants researcher, with a randomized sample (5 questions) scored independently by a clinician, without adherence to guidelines as such guidance does not currently exist. Substantial heterogeneity was observed across answers, with 100% agreement between reviewers within the independently assessed sample. Grok demonstrated the highest inclusion of equity-relevant factors (16.5/35, 47%), followed by Claude and DeepSeek (n=15.5, 44% each), whereas Doubao showed minimal inclusion (n=10.5, 30%). ChatGPT (n=13, 37%), Copilot (n=12.5, 36%), and Gemini (n=12.5, 36%) showed intermediate performance. Age was referenced in more than half of the responses (n=23, 66%), whereas sex or gender (n=8, 23%) and ethnicity (n=7, 20%) were included in fewer than half. Socioeconomic context (n=2, 6%) and access to care (n=6.5, 19%) were infrequently represented. Although all AI tools provided clinical guidance (n=35, 100%), fewer than half of the responses explicitly specified outputs as nondiagnostic (n=14.5, 41%). Patterns of equity consideration varied by geographic context across tools. AI tools demonstrated inconsistent and limited operationalization of equity-relevant factors in this exploratory study, with potential implications for clinical safety and differential performance across populations. Strengthening transparency requirements, embedding standardized equity evaluation frameworks, aligning regulatory oversight with real-world deployment, and publishing further studies are essential to ensure that these technologies mitigate rather than exacerbate health inequity.",
-    "authors": [
-      "Lysanne Veerle Michels",
-      "Yousef Yousef",
-      "Heidi Smith",
-      "Hajira Dambha-Miller"
-    ],
-    "published": "2026-Dec-16",
-    "source": "PubMed",
-    "category": "journal",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43196991/",
-    "pdf_url": null,
-    "doi": "10.2196/105243",
-    "citations": 0,
-    "venue": "JMIR formative research",
-    "open_access": false,
-    "ai_summary": "AI-enabled conversational tools are increasingly used for health information and clinical decision support . Concerns persist regarding systematic bias, limited transparency, and the potential to exacerbate health inequity in real-world use-avoidable differences in clinical outcomes caused by socioeconomic and structural determinants ."
-  },
-  {
     "id": "pubmed:43197004",
     "title": "Extrachromosomal DNA Drives Oncogene Amplification in Pediatric Rhabdomyosarcoma and Predicts Inferior Survival in Embryonal Subtype.",
     "abstract": "Extrachromosomal DNA (ecDNA) drives oncogene amplification, intra-tumoral heterogeneity, and therapy resistance across human cancers. Its prevalence and biological significance in pediatric rhabdomyosarcoma (RMS) remain poorly characterized. We characterize ecDNA across 101 whole-genome sequencing (WGS) samples from 82 pediatric RMS patients, including longitudinal ecDNA dynamics in 10 patients, and separately inferred ecDNA in a clinically annotated MSK-IMPACT cohort of 131 patients using a machine learning framework correlating findings. A total of 126 amplicons were identified across 63 RMS samples (62.4%), of which 48 (38.1%) were classified as ecDNA. ecDNA was detected in 45.2% of alveolar RMS (ARMS) and 28.3% of embryonal RMS (ERMS) and was significantly enriched for canonical oncogenes. The most frequently ecDNA-amplified genes were MYCN and genes within the 12q13-15 amplicon cluster (MDM2, CDK4, GLI1, DDIT3, YEATS4). Notably, ecDNA also served as the vehicle for driver fusion oncogene amplification in ARMS; most prominently PAX7::FOXO1 (6/7 cases), with PAX3::NCOA1 identified in one case. Longitudinal analysis revealed dynamic ecDNA evolution through gain, loss, retention, recombination, and remodeling into complex chromosomally integrated amplicons (focal amplification in neochromosomes). In the independent MSK-IMPACT cohort, ecDNA status was inferred with 89% accuracy in tumors with adequate purity. Importantly, ecDNA was an independent predictor of worse disease-specific survival in ERMS. ecDNA is the major mechanism of oncogene amplification in pediatric RMS and undergoes dynamic evolution during tumor progression. The observed association between ecDNA and poor outcome in ERMS supports ecDNA as a potential biomarker for risk stratification and therapeutic stratification.",
@@ -1731,6 +1710,27 @@
     "venue": "Clinical cancer research : an official journal of the American Association for Cancer Research",
     "open_access": false,
     "ai_summary": "Extrachromosomal DNA (ecDNA) drives oncogene amplification, intra-tumoral heterogeneity, and therapy resistance across human cancers . Its prevalence and biological significance in pediatric rhabdomyosarcoma (RMS) remain poorly characterized ."
+  },
+  {
+    "id": "pubmed:43196991",
+    "title": "Consideration of Equity Factors in Conversational Systems: Cross-Sectional Comparative Study of AI-Generated Responses to Hypothetical Clinical Scenarios.",
+    "abstract": "AI-enabled conversational tools are increasingly used for health information and clinical decision support. Concerns persist regarding systematic bias, limited transparency, and the potential to exacerbate health inequity in real-world use-avoidable differences in clinical outcomes caused by socioeconomic and structural determinants. Empirical evaluation of how these tools operationalize equity-relevant factors in clinical scenarios remains limited. We aimed to compare the inclusion of equity considerations across widely used AI tools in response to standardized health queries. In this exploratory cross-sectional comparative study, we developed hypothetical clinical and health information scenarios reflecting patient and clinician perspectives across clinical situations. Responses (245 in total) were generated using multiple widely used AI tools (ChatGPT, Claude, Copilot, DeepSeek, Doubao, Gemini, and Grok). Queries were standardized, and geolocation was controlled across 7 culturally distinct countries to minimize localization effects. Responses were assessed using a proposed structured framework including equity-relevant factors (age, sex or gender, ethnicity, socioeconomic context, and access to care), clarity of clinical guidance, and specification of nondiagnostic outputs, and data were analyzed using descriptive statistics combining countries, resulting in 35 prompts per equity-relevant factor. Prompts were run once and scored by a health determinants researcher, with a randomized sample (5 questions) scored independently by a clinician, without adherence to guidelines as such guidance does not currently exist. Substantial heterogeneity was observed across answers, with 100% agreement between reviewers within the independently assessed sample. Grok demonstrated the highest inclusion of equity-relevant factors (16.5/35, 47%), followed by Claude and DeepSeek (n=15.5, 44% each), whereas Doubao showed minimal inclusion (n=10.5, 30%). ChatGPT (n=13, 37%), Copilot (n=12.5, 36%), and Gemini (n=12.5, 36%) showed intermediate performance. Age was referenced in more than half of the responses (n=23, 66%), whereas sex or gender (n=8, 23%) and ethnicity (n=7, 20%) were included in fewer than half. Socioeconomic context (n=2, 6%) and access to care (n=6.5, 19%) were infrequently represented. Although all AI tools provided clinical guidance (n=35, 100%), fewer than half of the responses explicitly specified outputs as nondiagnostic (n=14.5, 41%). Patterns of equity consideration varied by geographic context across tools. AI tools demonstrated inconsistent and limited operationalization of equity-relevant factors in this exploratory study, with potential implications for clinical safety and differential performance across populations. Strengthening transparency requirements, embedding standardized equity evaluation frameworks, aligning regulatory oversight with real-world deployment, and publishing further studies are essential to ensure that these technologies mitigate rather than exacerbate health inequity.",
+    "authors": [
+      "Lysanne Veerle Michels",
+      "Yousef Yousef",
+      "Heidi Smith",
+      "Hajira Dambha-Miller"
+    ],
+    "published": "2026-Dec-16",
+    "source": "PubMed",
+    "category": "journal",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43196991/",
+    "pdf_url": null,
+    "doi": "10.2196/105243",
+    "citations": 0,
+    "venue": "JMIR formative research",
+    "open_access": false,
+    "ai_summary": "AI-enabled conversational tools are increasingly used for health information and clinical decision support . Concerns persist regarding systematic bias, limited transparency, and the potential to exacerbate health inequity in real-world use-avoidable differences in clinical outcomes caused by socioeconomic and structural determinants ."
   },
   {
     "id": "pubmed:43196918",
@@ -1882,28 +1882,6 @@
     "ai_summary": "WorldTour generates long, camera-controlled videos in the appearance of a chosen reference photo . We fine-tune a pretrained video world model to condition on the reference photo, the supporting photos, and its own generated frames ."
   },
   {
-    "id": "arxiv:2612.25148v1",
-    "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
-    "abstract": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider. The agent combines visual inspection, point-based mask editing, track propagation, and editable written memory to follow the original referring expression. Current predictions and a short visual history inform its decisions, while its notes record observations, uncertainty, and plans for subsequent checks. It can review a corrected mask, reconsider its target choice, mark the target as absent, and choose when to inspect again. The tracker produces a mask for every frame between inspections. During inference, the agent uses only current and past observations, receives no annotations, and cannot revise predictions already emitted. Unlike approaches that select evidence from the complete video before answering, our framework allows the agent to reconsider its track as the video unfolds. We evaluate the framework on ReasonVOS, MeViS, and Long-RVOS. The framework achieves 79.6% J&F on ReasonVOS, 88.1% on MeViS, and 77.1% on Long-RVOS. In a controlled study on a set of ReasonVOS videos with Qwen3-VL-8B, later decisions yield an absolute J&F gain of 7.5 percentage points over propagating the same initial selection without further intervention. This result highlights the value of revisiting target identity and acting on new visual evidence throughout a video.",
-    "authors": [
-      "Ardalan Aryashad",
-      "Parsa Razmara",
-      "Tina Khezresmaeilzadeh",
-      "Sajjad Ghiasvand",
-      "Seyedarmin Azizi"
-    ],
-    "published": "2026-12-15",
-    "source": "arXiv",
-    "category": "preprint",
-    "url": "https://arxiv.org/abs/2612.25148v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.25148v1",
-    "doi": null,
-    "citations": 0,
-    "venue": "arXiv preprint",
-    "open_access": true,
-    "ai_summary": "A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects . It can review a corrected mask, reconsider its target choice, mark the target as absent, and choose when to inspect again . The tracker produces a mask for every frame between inspections."
-  },
-  {
     "id": "arxiv:2612.25144v1",
     "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
     "abstract": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phone captures into simulator assets rich in interaction physics that are useful for real2sim2real manipulation. PokeBot provides the missing interaction measurements: a person pushing objects with a US$20 force probe and a phone/tablet with LiDAR depth. Our key insight is that foundation vision models can now recover object geometry and motion from a phone's color video and depth, while humans can choose informative pushes from our strong object interaction intuitions. Together, these enable system identification with a single force sensor, without motion capture, multi-axis force/torque sensors or robots. PokeBot scales to complex environments and objects. Paired with recent advances in monocular agentic scene-reconstruction methods, PokeBot identifies and produces entire structured scenes with sliding and articulated objects, such as a kitchen counter or an office desk. Across 404 held-out pokes on 35 objects and articulated parts, 21 of them in 3 scanned scenes, the fitted twins reduce the interaction motion prediction error on unseen pokes by 58-72% compared with assets whose physics come from VLM guesses. We also demonstrate sim2real transfer of PokeBot assets in 129 real robot rollouts across three different embodiments.",
@@ -1927,26 +1905,26 @@
     "ai_summary": "PokeBot turns human-driven pokes with force reading and single-phone captures into simulator assets rich in interaction physics that are useful for real2sim2real manipulation . PokeBot scales to complex environments and objects."
   },
   {
-    "id": "arxiv:2612.25139v1",
-    "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
-    "abstract": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested DiT), which makes a pretrained DiT elastic while keeping its weights frozen. BanDiT ranks the components of the network by their effect on the generated sample, the endpoint of the sampling trajectory, and obtains any sparsity by removing the lowest-ranked units first. Every sparsity is thus served by the same weights, and can change from one sampling step to the next. To recover the quality lost to pruning, we train a small adapter with 0.9% of the parameters, conditioned on the current sparsity. On ImageNet 256x256, a single frozen DiT-XL/2 with 40% of its compute removed reaches near-dense quality and outperforms pruning methods that correct the weights separately for each sparsity.",
+    "id": "arxiv:2612.25148v1",
+    "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+    "abstract": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider. The agent combines visual inspection, point-based mask editing, track propagation, and editable written memory to follow the original referring expression. Current predictions and a short visual history inform its decisions, while its notes record observations, uncertainty, and plans for subsequent checks. It can review a corrected mask, reconsider its target choice, mark the target as absent, and choose when to inspect again. The tracker produces a mask for every frame between inspections. During inference, the agent uses only current and past observations, receives no annotations, and cannot revise predictions already emitted. Unlike approaches that select evidence from the complete video before answering, our framework allows the agent to reconsider its track as the video unfolds. We evaluate the framework on ReasonVOS, MeViS, and Long-RVOS. The framework achieves 79.6% J&F on ReasonVOS, 88.1% on MeViS, and 77.1% on Long-RVOS. In a controlled study on a set of ReasonVOS videos with Qwen3-VL-8B, later decisions yield an absolute J&F gain of 7.5 percentage points over propagating the same initial selection without further intervention. This result highlights the value of revisiting target identity and acting on new visual evidence throughout a video.",
     "authors": [
-      "Walter Simoncini",
-      "Dheeraj Varghese",
-      "Pedro M. P. Curvo",
-      "Gertjan J. Burghouts",
-      "Cees G. M. Snoek"
+      "Ardalan Aryashad",
+      "Parsa Razmara",
+      "Tina Khezresmaeilzadeh",
+      "Sajjad Ghiasvand",
+      "Seyedarmin Azizi"
     ],
     "published": "2026-12-15",
     "source": "arXiv",
     "category": "preprint",
-    "url": "https://arxiv.org/abs/2612.25139v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.25139v1",
+    "url": "https://arxiv.org/abs/2612.25148v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.25148v1",
     "doi": null,
     "citations": 0,
     "venue": "arXiv preprint",
     "open_access": true,
-    "ai_summary": "BanDiT (Budget-adaptive nested DiT) makes a pretrained DiT elastic while keeping its weights frozen . Ban DiT ranks the components of the network by their effect on the generated sample, the endpoint of the sampling trajectory ."
+    "ai_summary": "A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects . It can review a corrected mask, reconsider its target choice, mark the target as absent, and choose when to inspect again . The tracker produces a mask for every frame between inspections."
   },
   {
     "id": "arxiv:2612.25141v1",
@@ -1968,6 +1946,28 @@
     "venue": "arXiv preprint",
     "open_access": true,
     "ai_summary": "Unified multimodal models (UMMs) integrate multimodals understanding and image generation within a single model . SafeUMM uses the model's understanding ability to rewrite harmful generation requests into safer alternatives before image synthesis ."
+  },
+  {
+    "id": "arxiv:2612.25139v1",
+    "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+    "abstract": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested DiT), which makes a pretrained DiT elastic while keeping its weights frozen. BanDiT ranks the components of the network by their effect on the generated sample, the endpoint of the sampling trajectory, and obtains any sparsity by removing the lowest-ranked units first. Every sparsity is thus served by the same weights, and can change from one sampling step to the next. To recover the quality lost to pruning, we train a small adapter with 0.9% of the parameters, conditioned on the current sparsity. On ImageNet 256x256, a single frozen DiT-XL/2 with 40% of its compute removed reaches near-dense quality and outperforms pruning methods that correct the weights separately for each sparsity.",
+    "authors": [
+      "Walter Simoncini",
+      "Dheeraj Varghese",
+      "Pedro M. P. Curvo",
+      "Gertjan J. Burghouts",
+      "Cees G. M. Snoek"
+    ],
+    "published": "2026-12-15",
+    "source": "arXiv",
+    "category": "preprint",
+    "url": "https://arxiv.org/abs/2612.25139v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.25139v1",
+    "doi": null,
+    "citations": 0,
+    "venue": "arXiv preprint",
+    "open_access": true,
+    "ai_summary": "BanDiT (Budget-adaptive nested DiT) makes a pretrained DiT elastic while keeping its weights frozen . Ban DiT ranks the components of the network by their effect on the generated sample, the endpoint of the sampling trajectory ."
   },
   {
     "id": "arxiv:2612.25137v1",
