@@ -1,9 +1,9 @@
 name: TechPulse Scrape & Deploy
 
-on:
-  schedule:
-    - cron: "0 */6 * * *"
-  workflow_dispatch: {}
+# on:
+#   schedule:
+#     - cron: "0 */6 * * *"
+#   workflow_dispatch: {}
 
 # Queue overlapping runs instead of letting them race on push. Never cancel a
 # run mid-commit, or a half-finished push can wedge the branch.
